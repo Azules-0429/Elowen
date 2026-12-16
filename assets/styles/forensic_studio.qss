@@ -1,0 +1,228 @@
+QWidget#mediaStudio {
+    background-color: @BG@;
+}
+
+/* EIE fields use native layouts and measured minima, not fixed heights. */
+QWidget#studioSection {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 7px;
+}
+
+QToolButton#sectionToggle {
+    padding: 5px 10px;
+    border: none;
+    font-weight: 600;
+}
+
+QLabel#eieFieldLabel {
+    color: @TEXT@;
+    border: none;
+    padding: 0;
+}
+
+QWidget#eieConfiguration QSpinBox {
+    padding: 6px 32px 6px 8px;
+}
+
+QWidget#eieConfiguration QSpinBox:disabled {
+    color: @MUTED@;
+    background-color: @SOFT@;
+}
+
+QWidget#eieConfiguration QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 24px;
+    border: none;
+    background-color: @SOFT@;
+}
+
+QWidget#eieConfiguration QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 24px;
+    border: none;
+    background-color: @SOFT@;
+}
+
+QWidget#eieConfiguration QSpinBox::up-arrow,
+QWidget#eieConfiguration QSpinBox::down-arrow {
+    width: 9px;
+    height: 6px;
+}
+
+QWidget#eieConfiguration QListWidget::item {
+    padding: 4px 6px;
+}
+
+QWidget#sidebar QPushButton#navigation {
+    padding: 7px 8px;
+}
+
+QWidget#sidebar QToolButton {
+    padding: 4px;
+}
+
+QWidget#studioWorkspace {
+    background-color: @BG@;
+}
+
+QWidget#contentPage {
+    background-color: @BG@;
+}
+
+QLabel#pageTitle {
+    padding-bottom: 2px;
+}
+
+QFrame#reportGroup {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 10px;
+}
+
+QFrame#reportGroup QLabel {
+    color: @TEXT@;
+}
+
+QWidget#studioContextHeader {
+    background-color: @CARD@;
+    border-bottom: 1px solid @BORDER@;
+}
+
+QLabel#studioContextChip {
+    color: @TEXT@;
+    background-color: @SOFT@;
+    border: 1px solid @BORDER@;
+    border-radius: 6px;
+    padding: 5px 8px;
+}
+
+QLabel#studioContextOperator {
+    color: @TEXT@;
+    padding: 4px 8px;
+    font-weight: 600;
+}
+
+QWidget#mediaPanel {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 8px;
+}
+
+QLabel#mediaPanelTitle {
+    color: @TEXT@;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 2px 3px 5px 3px;
+}
+
+QLabel#mediaContextHeader {
+    background-color: @SOFT@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-weight: 600;
+}
+
+QSplitter#mediaWorkspaceSplitter::handle,
+QSplitter#mediaVerticalSplitter::handle,
+QSplitter::handle {
+    background-color: @BORDER@;
+}
+
+QSplitter::handle:horizontal {
+    width: 7px;
+}
+
+QSplitter#mediaWorkspaceSplitter::handle:horizontal {
+    width: 6px;
+}
+
+QSplitter::handle:vertical {
+    height: 7px;
+}
+
+QSplitter#mediaVerticalSplitter::handle:vertical {
+    height: 6px;
+}
+
+QSplitter::handle:hover {
+    background-color: @ACCENT@;
+}
+
+QTabWidget#mediaContextTabs::pane {
+    background: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 6px;
+}
+
+QTabWidget#mediaContextTabs QTabBar::tab {
+    background: @SOFT@;
+    color: @MUTED@;
+    border: 1px solid @BORDER@;
+    padding: 6px 12px;
+}
+
+QTabWidget#mediaContextTabs QTabBar::tab:selected {
+    background: @SELECTED@;
+    color: @SELECTED_TEXT@;
+    font-weight: 700;
+}
+
+QLabel#mediaContextEmpty {
+    color: @MUTED@;
+    padding: 12px;
+}
+
+QGraphicsView#videoViewer {
+    background: #090F0C;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+}
+
+QGraphicsView#imageViewer {
+    background: #090F0C;
+    border: 1px solid @BORDER@;
+}
+
+QLabel#mediaDiagnostic {
+    color: @MUTED@;
+    padding: 2px 4px;
+}
+
+/* Compact media controls.  Padding is reduced without fixing heights so
+   translated labels and high-DPI font metrics keep their full glyphs. */
+QWidget#mediaStudio QPushButton {
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+QWidget#mediaStudio QPushButton:disabled {
+    background-color: @SOFT@;
+    color: @MUTED@;
+}
+
+QWidget#mediaStudio QLineEdit,
+QWidget#mediaStudio QComboBox {
+    padding: 3px 6px;
+}
+
+QWidget#mediaStudio QToolButton {
+    padding: 3px 8px;
+}
+
+QWidget#mediaStudio QLabel#mediaPanelTitle {
+    font-size: 14px;
+    padding: 0 2px 3px 2px;
+}
+
+QWidget#mediaStudio QLabel#mediaContextHeader {
+    padding: 5px 8px;
+}
+
+QWidget#mediaStudio QTabWidget#mediaContextTabs QTabBar::tab {
+    padding: 4px 9px;
+}

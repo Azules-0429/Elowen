@@ -1,0 +1,61 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.pytest-tmp/
+.pytest-tmp-local-*/
+.pytest-local-check/
+.elowen-test-*/
+.demo-data/
+.coverage
+htmlcov/
+
+# Configuración privada
+.env
+.env.*
+!.env.example
+
+# Evidencias forenses privadas
+datasets/
+workspace/
+evidence/
+exports/
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+*-journal
+
+# Copias de seguridad de WhatsApp
+*.crypt12
+*.crypt14
+*.crypt15
+
+# Claves criptográficas
+*.key
+*.pem
+*.p12
+
+# Registros
+*.log
+
+# Compilación
+build/
+dist/
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+
+# R0 preservation snapshots
+.elowen-r0-preservation/
+.elowen-baseline-252/
+.elowen-r4-preservation-264-20261202/
+.elowen-r4-preservation-current-20261202/

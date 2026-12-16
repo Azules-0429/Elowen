@@ -1,0 +1,1646 @@
+{
+    "schema":  "elowen-public-source-allowlist-v1",
+    "candidate":  "Elowen R5.4.5 reconstructed academic GitHub source package",
+    "publicationAuthorized":  true,
+    "authorizationsRequired":  2,
+    "files":  [
+                  {
+                      "source":  "elowen/__init__.py",
+                      "destination":  "elowen/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/__init__.py",
+                      "destination":  "elowen/analysis/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/artifact_extractor.py",
+                      "destination":  "elowen/analysis/artifact_extractor.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/cartography.py",
+                      "destination":  "elowen/analysis/cartography.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/communication_analyzer.py",
+                      "destination":  "elowen/analysis/communication_analyzer.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/correlation_engine.py",
+                      "destination":  "elowen/analysis/correlation_engine.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/documents/__init__.py",
+                      "destination":  "elowen/analysis/documents/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/documents/contracts.py",
+                      "destination":  "elowen/analysis/documents/contracts.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/documents/detection.py",
+                      "destination":  "elowen/analysis/documents/detection.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/documents/extractors.py",
+                      "destination":  "elowen/analysis/documents/extractors.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/documents/pdf_renderer.py",
+                      "destination":  "elowen/analysis/documents/pdf_renderer.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/findings_manager.py",
+                      "destination":  "elowen/analysis/findings_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/geospatial_engine.py",
+                      "destination":  "elowen/analysis/geospatial_engine.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/intelligence_engine.py",
+                      "destination":  "elowen/analysis/intelligence_engine.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/media_pipeline.py",
+                      "destination":  "elowen/analysis/media_pipeline.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/multimedia_analyzer.py",
+                      "destination":  "elowen/analysis/multimedia_analyzer.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/pattern_detector.py",
+                      "destination":  "elowen/analysis/pattern_detector.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/analysis/vcard_parser.py",
+                      "destination":  "elowen/analysis/vcard_parser.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/__init__.py",
+                      "destination":  "elowen/application/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/container.py",
+                      "destination":  "elowen/application/container.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/document_service.py",
+                      "destination":  "elowen/application/document_service.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/geospatial_service.py",
+                      "destination":  "elowen/application/geospatial_service.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/investigation_context.py",
+                      "destination":  "elowen/application/investigation_context.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/multimedia_navigation.py",
+                      "destination":  "elowen/application/multimedia_navigation.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/multimedia_service.py",
+                      "destination":  "elowen/application/multimedia_service.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/application/operation_coordinator.py",
+                      "destination":  "elowen/application/operation_coordinator.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/config.py",
+                      "destination":  "elowen/config.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/__init__.py",
+                      "destination":  "elowen/core/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/analysis_manager.py",
+                      "destination":  "elowen/core/analysis_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/audit_manager.py",
+                      "destination":  "elowen/core/audit_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/case_manager.py",
+                      "destination":  "elowen/core/case_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/evidence_manager.py",
+                      "destination":  "elowen/core/evidence_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/integrity.py",
+                      "destination":  "elowen/core/integrity.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/core/work_copy_manager.py",
+                      "destination":  "elowen/core/work_copy_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/__init__.py",
+                      "destination":  "elowen/database/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/analysis_schema.py",
+                      "destination":  "elowen/database/analysis_schema.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/audit_schema.py",
+                      "destination":  "elowen/database/audit_schema.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/connection.py",
+                      "destination":  "elowen/database/connection.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/evidence_schema.py",
+                      "destination":  "elowen/database/evidence_schema.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/intelligence_schema.py",
+                      "destination":  "elowen/database/intelligence_schema.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/migrations.py",
+                      "destination":  "elowen/database/migrations.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/schema.py",
+                      "destination":  "elowen/database/schema.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/database/work_copy_schema.py",
+                      "destination":  "elowen/database/work_copy_schema.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/domain/__init__.py",
+                      "destination":  "elowen/domain/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/domain/contracts.py",
+                      "destination":  "elowen/domain/contracts.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/domain/geospatial.py",
+                      "destination":  "elowen/domain/geospatial.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/infrastructure/__init__.py",
+                      "destination":  "elowen/infrastructure/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/infrastructure/repositories/__init__.py",
+                      "destination":  "elowen/infrastructure/repositories/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/infrastructure/repositories/document_repository.py",
+                      "destination":  "elowen/infrastructure/repositories/document_repository.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/infrastructure/repositories/geospatial_repository.py",
+                      "destination":  "elowen/infrastructure/repositories/geospatial_repository.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/infrastructure/repositories/multimedia_repository.py",
+                      "destination":  "elowen/infrastructure/repositories/multimedia_repository.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/parsers/__init__.py",
+                      "destination":  "elowen/parsers/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/parsers/whatsapp_txt.py",
+                      "destination":  "elowen/parsers/whatsapp_txt.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/parsers/whatsapp_zip.py",
+                      "destination":  "elowen/parsers/whatsapp_zip.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/reports/__init__.py",
+                      "destination":  "elowen/reports/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/reports/report_engine.py",
+                      "destination":  "elowen/reports/report_engine.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/__init__.py",
+                      "destination":  "elowen/ui/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/analysis_page.py",
+                      "destination":  "elowen/ui/analysis_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/app_identity.py",
+                      "destination":  "elowen/ui/app_identity.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/audit_page.py",
+                      "destination":  "elowen/ui/audit_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/case_dialog.py",
+                      "destination":  "elowen/ui/case_dialog.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/design/__init__.py",
+                      "destination":  "elowen/ui/design/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/design/layout_widgets.py",
+                      "destination":  "elowen/ui/design/layout_widgets.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/design/metrics.py",
+                      "destination":  "elowen/ui/design/metrics.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/design/tokens.py",
+                      "destination":  "elowen/ui/design/tokens.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/documents_page.py",
+                      "destination":  "elowen/ui/documents_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/evidence_page.py",
+                      "destination":  "elowen/ui/evidence_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/geospatial_page.py",
+                      "destination":  "elowen/ui/geospatial_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/intelligence_page.py",
+                      "destination":  "elowen/ui/intelligence_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/language_manager.py",
+                      "destination":  "elowen/ui/language_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/main_window.py",
+                      "destination":  "elowen/ui/main_window.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/media_navigation.py",
+                      "destination":  "elowen/ui/media_navigation.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/notifications.py",
+                      "destination":  "elowen/ui/notifications.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/reports_page.py",
+                      "destination":  "elowen/ui/reports_page.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/table_utils.py",
+                      "destination":  "elowen/ui/table_utils.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/task_runner.py",
+                      "destination":  "elowen/ui/task_runner.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/ui/theme_manager.py",
+                      "destination":  "elowen/ui/theme_manager.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/utils/__init__.py",
+                      "destination":  "elowen/utils/__init__.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/utils/e_validation_scenarios.py",
+                      "destination":  "elowen/utils/e_validation_scenarios.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/utils/synthetic_geospatial.py",
+                      "destination":  "elowen/utils/synthetic_geospatial.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/utils/synthetic_multimedia.py",
+                      "destination":  "elowen/utils/synthetic_multimedia.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "elowen/utils/synthetic_scenarios.py",
+                      "destination":  "elowen/utils/synthetic_scenarios.py",
+                      "kind":  "application-source"
+                  },
+                  {
+                      "source":  "tests/conftest.py",
+                      "destination":  "tests/conftest.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_architecture_r1.py",
+                      "destination":  "tests/test_architecture_r1.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_audit_exports.py",
+                      "destination":  "tests/test_audit_exports.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_audit_integration.py",
+                      "destination":  "tests/test_audit_integration.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_audit_manager.py",
+                      "destination":  "tests/test_audit_manager.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_cartography.py",
+                      "destination":  "tests/test_cartography.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_case_manager.py",
+                      "destination":  "tests/test_case_manager.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_document_archive.py",
+                      "destination":  "tests/test_document_archive.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_document_engine.py",
+                      "destination":  "tests/test_document_engine.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_document_formats.py",
+                      "destination":  "tests/test_document_formats.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_document_service.py",
+                      "destination":  "tests/test_document_service.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_e_validation_scenarios.py",
+                      "destination":  "tests/test_e_validation_scenarios.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_evidence_manager.py",
+                      "destination":  "tests/test_evidence_manager.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_geospatial_engine.py",
+                      "destination":  "tests/test_geospatial_engine.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_integrity.py",
+                      "destination":  "tests/test_integrity.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_intelligence_engine.py",
+                      "destination":  "tests/test_intelligence_engine.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_language_manager.py",
+                      "destination":  "tests/test_language_manager.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_linguistic_quality.py",
+                      "destination":  "tests/test_linguistic_quality.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_media_pipeline.py",
+                      "destination":  "tests/test_media_pipeline.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_migrations.py",
+                      "destination":  "tests/test_migrations.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_multimedia_service.py",
+                      "destination":  "tests/test_multimedia_service.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_run_tests.py",
+                      "destination":  "tests/test_run_tests.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_synthetic_multimedia_scenario.py",
+                      "destination":  "tests/test_synthetic_multimedia_scenario.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_ui_documents.py",
+                      "destination":  "tests/test_ui_documents.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_ui_forensics.py",
+                      "destination":  "tests/test_ui_forensics.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_ui_geospatial.py",
+                      "destination":  "tests/test_ui_geospatial.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_ui_visual_layout.py",
+                      "destination":  "tests/test_ui_visual_layout.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_whatsapp_analysis.py",
+                      "destination":  "tests/test_whatsapp_analysis.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "tests/test_work_copy_manager.py",
+                      "destination":  "tests/test_work_copy_manager.py",
+                      "kind":  "synthetic-test-source"
+                  },
+                  {
+                      "source":  "combined-project-scope-declaration-plus-LICENSES/GPL-3.0.txt",
+                      "destination":  "LICENSE",
+                      "kind":  "project-license-declaration-and-full-GPL-3.0-text"
+                  },
+                  {
+                      "source":  "staging notice plus documentation-rights status addendum",
+                      "destination":  "THIRD_PARTY_NOTICES.md",
+                      "kind":  "third-party-and-pending-document-rights-notices"
+                  },
+                  {
+                      "source":  ".gitignore",
+                      "destination":  ".gitignore",
+                      "kind":  "project-metadata"
+                  },
+                  {
+                      "source":  "main.py",
+                      "destination":  "main.py",
+                      "kind":  "project-metadata"
+                  },
+                  {
+                      "source":  "pyproject.toml",
+                      "destination":  "pyproject.toml",
+                      "kind":  "project-metadata"
+                  },
+                  {
+                      "source":  "requirements-source.txt",
+                      "destination":  "requirements-source.txt",
+                      "kind":  "project-metadata"
+                  },
+                  {
+                      "source":  "requirements-source-tests.txt",
+                      "destination":  "requirements-source-tests.txt",
+                      "kind":  "project-metadata"
+                  },
+                  {
+                      "source":  "project:README.md",
+                      "destination":  "README.md",
+                      "kind":  "bilingual-project-overview"
+                  },
+                  {
+                      "source":  "packaging/public-source-template/PUBLICATION_STATUS.md",
+                      "destination":  "PUBLICATION_STATUS.md",
+                      "kind":  "candidate-limitations"
+                  },
+                  {
+                      "source":  "packaging/public-source-template/docs/GEOSPATIAL_INTELLIGENCE.md",
+                      "destination":  "docs/GEOSPATIAL_INTELLIGENCE.md",
+                      "kind":  "sanitized-public-doc"
+                  },
+                  {
+                      "source":  "docs/ACADEMIC_COMPLIANCE.md",
+                      "destination":  "docs/ACADEMIC_COMPLIANCE.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/ARCHITECTURE.md",
+                      "destination":  "docs/ARCHITECTURE.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/FORENSIC_METHODOLOGY.md",
+                      "destination":  "docs/FORENSIC_METHODOLOGY.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/FORENSIC_STUDIO_DESIGN.md",
+                      "destination":  "docs/FORENSIC_STUDIO_DESIGN.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/INTELLIGENCE_ENGINE.md",
+                      "destination":  "docs/INTELLIGENCE_ENGINE.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/MULTIMEDIA_ENGINE.md",
+                      "destination":  "docs/MULTIMEDIA_ENGINE.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/PARSER_SPECIFICATION.md",
+                      "destination":  "docs/PARSER_SPECIFICATION.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/REQUIREMENTS.md",
+                      "destination":  "docs/REQUIREMENTS.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/SUPPORTED_FORMATS.md",
+                      "destination":  "docs/SUPPORTED_FORMATS.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/TERMINOLOGY_GLOSSARY.md",
+                      "destination":  "docs/TERMINOLOGY_GLOSSARY.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/TRACEABILITY_MATRIX.md",
+                      "destination":  "docs/TRACEABILITY_MATRIX.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "docs/SOURCE_INSTALL_WINDOWS.md",
+                      "destination":  "docs/SOURCE_INSTALL_WINDOWS.md",
+                      "kind":  "public-project-documentation"
+                  },
+                  {
+                      "source":  "scripts/install_source_windows.cmd",
+                      "destination":  "scripts/install_source_windows.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/run_source_windows.cmd",
+                      "destination":  "scripts/run_source_windows.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/run_tests.cmd",
+                      "destination":  "scripts/run_tests.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/run_tests.py",
+                      "destination":  "scripts/run_tests.py",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/__init__.py",
+                      "destination":  "scripts/__init__.py",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_e_validation_scenarios.cmd",
+                      "destination":  "scripts/generate_e_validation_scenarios.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_e_validation_scenarios.py",
+                      "destination":  "scripts/generate_e_validation_scenarios.py",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_r4_av_scenarios.py",
+                      "destination":  "scripts/generate_r4_av_scenarios.py",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_synthetic_documents.cmd",
+                      "destination":  "scripts/generate_synthetic_documents.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_synthetic_documents.py",
+                      "destination":  "scripts/generate_synthetic_documents.py",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_synthetic_geospatial.cmd",
+                      "destination":  "scripts/generate_synthetic_geospatial.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "packaging/public-source-template/scripts/generate_synthetic_geospatial.py",
+                      "destination":  "scripts/generate_synthetic_geospatial.py",
+                      "kind":  "sanitized-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_synthetic_multimedia.cmd",
+                      "destination":  "scripts/generate_synthetic_multimedia.cmd",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "scripts/generate_synthetic_multimedia.py",
+                      "destination":  "scripts/generate_synthetic_multimedia.py",
+                      "kind":  "source-or-synthetic-script"
+                  },
+                  {
+                      "source":  "assets/cartography/natural-earth-5.1.2/LICENSE.md",
+                      "destination":  "assets/cartography/natural-earth-5.1.2/LICENSE.md",
+                      "kind":  "licensed-public-domain-map-resource"
+                  },
+                  {
+                      "source":  "assets/cartography/natural-earth-5.1.2/ne_10m_admin_1_states_provinces.geojson",
+                      "destination":  "assets/cartography/natural-earth-5.1.2/ne_10m_admin_1_states_provinces.geojson",
+                      "kind":  "licensed-public-domain-map-resource"
+                  },
+                  {
+                      "source":  "assets/cartography/natural-earth-5.1.2/ne_10m_populated_places_simple.geojson",
+                      "destination":  "assets/cartography/natural-earth-5.1.2/ne_10m_populated_places_simple.geojson",
+                      "kind":  "licensed-public-domain-map-resource"
+                  },
+                  {
+                      "source":  "assets/cartography/natural-earth-5.1.2/ne_50m_admin_0_countries.geojson",
+                      "destination":  "assets/cartography/natural-earth-5.1.2/ne_50m_admin_0_countries.geojson",
+                      "kind":  "licensed-public-domain-map-resource"
+                  },
+                  {
+                      "source":  "assets/cartography/natural-earth-5.1.2/README.md",
+                      "destination":  "assets/cartography/natural-earth-5.1.2/README.md",
+                      "kind":  "licensed-public-domain-map-resource"
+                  },
+                  {
+                      "source":  "assets/fonts/Elowen-DejaVuSans-Bold.ttf",
+                      "destination":  "assets/fonts/Elowen-DejaVuSans-Bold.ttf",
+                      "kind":  "licensed-dejavu-resource"
+                  },
+                  {
+                      "source":  "assets/fonts/Elowen-DejaVuSans.ttf",
+                      "destination":  "assets/fonts/Elowen-DejaVuSans.ttf",
+                      "kind":  "licensed-dejavu-resource"
+                  },
+                  {
+                      "source":  "assets/fonts/LICENSE_DEJAVU.txt",
+                      "destination":  "assets/fonts/LICENSE_DEJAVU.txt",
+                      "kind":  "licensed-dejavu-resource"
+                  },
+                  {
+                      "source":  "packaging/licenses/gnu/GPL-2.0.txt",
+                      "destination":  "LICENSES/gnu/GPL-2.0.txt",
+                      "kind":  "official-gnu-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/gnu/GPL-3.0.txt",
+                      "destination":  "LICENSES/GPL-3.0.txt",
+                      "kind":  "official-gnu-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/gnu/LGPL-2.1.txt",
+                      "destination":  "LICENSES/gnu/LGPL-2.1.txt",
+                      "kind":  "official-gnu-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/gnu/LGPL-3.0.txt",
+                      "destination":  "LICENSES/gnu/LGPL-3.0.txt",
+                      "kind":  "official-gnu-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/gnu/LICENSE_SHA256.csv",
+                      "destination":  "LICENSES/gnu/LICENSE_SHA256.csv",
+                      "kind":  "official-gnu-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/gnu/README.md",
+                      "destination":  "LICENSES/gnu/README.md",
+                      "kind":  "license-provenance"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/av-19.0.2/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/av-19.0.2/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/charset-normalizer-3.5.3/LICENSE",
+                      "destination":  "LICENSES/third-party/charset-normalizer-3.5.3/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/contourpy-1.4.0/LICENSE",
+                      "destination":  "LICENSES/third-party/contourpy-1.4.0/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/cycler-0.12.1/LICENSE",
+                      "destination":  "LICENSES/third-party/cycler-0.12.1/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/defusedxml-0.7.1/LICENSE",
+                      "destination":  "LICENSES/third-party/defusedxml-0.7.1/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/et-xmlfile-2.0.0/2-LICENCE.rst",
+                      "destination":  "LICENSES/third-party/et-xmlfile-2.0.0/2-LICENCE.rst",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/et-xmlfile-2.0.0/LICENCE.python",
+                      "destination":  "LICENSES/third-party/et-xmlfile-2.0.0/LICENCE.python",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/exifread-3.5.1/LICENSE",
+                      "destination":  "LICENSES/third-party/exifread-3.5.1/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/fonttools-4.69.1/2-LICENSE.external",
+                      "destination":  "LICENSES/third-party/fonttools-4.69.1/2-LICENSE.external",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/fonttools-4.69.1/LICENSE",
+                      "destination":  "LICENSES/third-party/fonttools-4.69.1/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/jinja2-3.1.6/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/jinja2-3.1.6/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/kiwisolver-1.5.1/LICENSE",
+                      "destination":  "LICENSES/third-party/kiwisolver-1.5.1/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/lxml-6.2.1/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/lxml-6.2.1/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/markupsafe-3.0.4/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/markupsafe-3.0.4/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/matplotlib-3.11.2/LICENSE",
+                      "destination":  "LICENSES/third-party/matplotlib-3.11.2/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/networkx-3.7/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/networkx-3.7/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/10-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/10-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/11-LICENSE.txt",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/11-LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/12-LICENSE",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/12-LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/13-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/13-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/14-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/14-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/15-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/15-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/16-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/16-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/17-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/17-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/18-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/18-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/19-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/19-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/2-LICENSE",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/2-LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/3-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/3-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/4-LICENSE.txt",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/4-LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/5-LICENSE.txt",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/5-LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/6-COPYING",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/6-COPYING",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/7-LICENSE",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/7-LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/8-LICENSE.md",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/8-LICENSE.md",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/9-LICENSE",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/9-LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/numpy-2.5.5/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/numpy-2.5.5/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/openpyxl-3.1.5/LICENCE.rst",
+                      "destination":  "LICENSES/third-party/openpyxl-3.1.5/LICENCE.rst",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/packaging-26.4/2-LICENSE.APACHE",
+                      "destination":  "LICENSES/third-party/packaging-26.4/2-LICENSE.APACHE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/packaging-26.4/3-LICENSE.BSD",
+                      "destination":  "LICENSES/third-party/packaging-26.4/3-LICENSE.BSD",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/packaging-26.4/LICENSE",
+                      "destination":  "LICENSES/third-party/packaging-26.4/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/pillow-13.0.0/LICENSE",
+                      "destination":  "LICENSES/third-party/pillow-13.0.0/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/pyinstaller-6.22.3/COPYING.txt",
+                      "destination":  "LICENSES/third-party/pyinstaller-6.22.3/COPYING.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/pyparsing-3.3.3/LICENSE",
+                      "destination":  "LICENSES/third-party/pyparsing-3.3.3/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/pypdf-7.3.1/LICENSE",
+                      "destination":  "LICENSES/third-party/pypdf-7.3.1/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/python-dateutil-4.0.0/LICENSE",
+                      "destination":  "LICENSES/third-party/python-dateutil-4.0.0/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/python-docx-1.2.0/LICENSE",
+                      "destination":  "LICENSES/third-party/python-docx-1.2.0/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/python-pptx-1.0.2/LICENSE",
+                      "destination":  "LICENSES/third-party/python-pptx-1.0.2/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/reportlab-5.1.2/LICENSE",
+                      "destination":  "LICENSES/third-party/reportlab-5.1.2/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/typing-extensions-4.16.0/LICENSE",
+                      "destination":  "LICENSES/third-party/typing-extensions-4.16.0/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/tzdata-2026.6/LICENSE",
+                      "destination":  "LICENSES/third-party/tzdata-2026.6/LICENSE",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "packaging/licenses/vendor-runtime-licenses/xlsxwriter-3.3.5/LICENSE.txt",
+                      "destination":  "LICENSES/third-party/xlsxwriter-3.3.5/LICENSE.txt",
+                      "kind":  "third-party-package-license-text"
+                  },
+                  {
+                      "source":  "create_assets.py",
+                      "destination":  "create_assets.py",
+                      "kind":  "project-svg-resource-generator"
+                  },
+                  {
+                      "source":  "assets/icons/botanical.svg",
+                      "destination":  "assets/icons/botanical.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/briefcase_dark.svg",
+                      "destination":  "assets/icons/briefcase_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/briefcase_green.svg",
+                      "destination":  "assets/icons/briefcase_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/briefcase_light.svg",
+                      "destination":  "assets/icons/briefcase_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/calendar_dark.svg",
+                      "destination":  "assets/icons/calendar_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/calendar_green.svg",
+                      "destination":  "assets/icons/calendar_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/calendar_light.svg",
+                      "destination":  "assets/icons/calendar_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/chat_dark.svg",
+                      "destination":  "assets/icons/chat_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/chat_green.svg",
+                      "destination":  "assets/icons/chat_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/chat_light.svg",
+                      "destination":  "assets/icons/chat_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/check_dark.svg",
+                      "destination":  "assets/icons/check_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/check_green.svg",
+                      "destination":  "assets/icons/check_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/check_light.svg",
+                      "destination":  "assets/icons/check_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/elowen_logo.svg",
+                      "destination":  "assets/icons/elowen_logo.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/folder_dark.svg",
+                      "destination":  "assets/icons/folder_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/folder_green.svg",
+                      "destination":  "assets/icons/folder_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/folder_light.svg",
+                      "destination":  "assets/icons/folder_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/history_dark.svg",
+                      "destination":  "assets/icons/history_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/history_green.svg",
+                      "destination":  "assets/icons/history_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/history_light.svg",
+                      "destination":  "assets/icons/history_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/home_dark.svg",
+                      "destination":  "assets/icons/home_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/home_green.svg",
+                      "destination":  "assets/icons/home_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/home_light.svg",
+                      "destination":  "assets/icons/home_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/image_dark.svg",
+                      "destination":  "assets/icons/image_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/image_green.svg",
+                      "destination":  "assets/icons/image_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/image_light.svg",
+                      "destination":  "assets/icons/image_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/layers_dark.svg",
+                      "destination":  "assets/icons/layers_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/layers_green.svg",
+                      "destination":  "assets/icons/layers_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/layers_light.svg",
+                      "destination":  "assets/icons/layers_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/network_dark.svg",
+                      "destination":  "assets/icons/network_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/network_green.svg",
+                      "destination":  "assets/icons/network_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/network_light.svg",
+                      "destination":  "assets/icons/network_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/report_dark.svg",
+                      "destination":  "assets/icons/report_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/report_green.svg",
+                      "destination":  "assets/icons/report_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/report_light.svg",
+                      "destination":  "assets/icons/report_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/search_dark.svg",
+                      "destination":  "assets/icons/search_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/search_green.svg",
+                      "destination":  "assets/icons/search_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/search_light.svg",
+                      "destination":  "assets/icons/search_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/shield_dark.svg",
+                      "destination":  "assets/icons/shield_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/shield_green.svg",
+                      "destination":  "assets/icons/shield_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/shield_light.svg",
+                      "destination":  "assets/icons/shield_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/users_dark.svg",
+                      "destination":  "assets/icons/users_dark.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/users_green.svg",
+                      "destination":  "assets/icons/users_green.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/icons/users_light.svg",
+                      "destination":  "assets/icons/users_light.svg",
+                      "kind":  "project-svg-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/languages/en.json",
+                      "destination":  "assets/languages/en.json",
+                      "kind":  "project-ui-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/languages/es.json",
+                      "destination":  "assets/languages/es.json",
+                      "kind":  "project-ui-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/languages/report_en.json",
+                      "destination":  "assets/languages/report_en.json",
+                      "kind":  "project-ui-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/languages/report_es.json",
+                      "destination":  "assets/languages/report_es.json",
+                      "kind":  "project-ui-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/styles/main.qss",
+                      "destination":  "assets/styles/main.qss",
+                      "kind":  "project-ui-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "assets/styles/forensic_studio.qss",
+                      "destination":  "assets/styles/forensic_studio.qss",
+                      "kind":  "project-ui-resource-pending-author-approval"
+                  },
+                  {
+                      "source":  "packaging/R5.4.5_SOURCE_ASSET_PROVENANCE.csv",
+                      "destination":  "ASSET_PROVENANCE.csv",
+                      "kind":  "asset-rights-review-register"
+                  },
+                  {
+                      "source":  "packaging/R5.4.5_SOURCE_ASSET_PROVENANCE.md",
+                      "destination":  "ASSET_PROVENANCE.md",
+                      "kind":  "asset-rights-review-summary"
+                  },
+                  {
+                      "source":  "packaging/AUTHOR_ASSET_RIGHTS_DECLARATION_TEMPLATE.md",
+                      "destination":  "ASSET_AUTHORIZATION_TEMPLATE.md",
+                      "kind":  "unsigned-author-review-form"
+                  },
+                  {
+                      "source":  "project:docs/es/INSTALLATION.md",
+                      "destination":  "docs/es/INSTALLATION.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/es/USER_MANUAL.md",
+                      "destination":  "docs/es/USER_MANUAL.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/en/INSTALLATION.md",
+                      "destination":  "docs/en/INSTALLATION.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/en/USER_MANUAL.md",
+                      "destination":  "docs/en/USER_MANUAL.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/es/INDEPENDENT_VALIDATION.md",
+                      "destination":  "docs/es/INDEPENDENT_VALIDATION.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/es/PUBLIC_SCREENSHOTS.md",
+                      "destination":  "docs/es/PUBLIC_SCREENSHOTS.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/es/ACADEMIC_SUBMISSION_STATUS.md",
+                      "destination":  "docs/es/ACADEMIC_SUBMISSION_STATUS.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "project:docs/SYNTHETIC_PUBLIC_DATASET.md",
+                      "destination":  "docs/SYNTHETIC_PUBLIC_DATASET.md",
+                      "kind":  "academic-documentation"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/Guia_Visual_Elowen.docx",
+                      "destination":  "docs/Guia_Visual_Elowen.docx",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/Protocolo_Validacion_Independiente.docx",
+                      "destination":  "docs/Protocolo_Validacion_Independiente.docx",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/pdf/Guia_Visual_Elowen.pdf",
+                      "destination":  "docs/pdf/Guia_Visual_Elowen.pdf",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/pdf/Manual_Instalacion_ES.pdf",
+                      "destination":  "docs/pdf/Manual_Instalacion_ES.pdf",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/pdf/Manual_Usuario_ES.pdf",
+                      "destination":  "docs/pdf/Manual_Usuario_ES.pdf",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/pdf/Manual_Instalacion_EN.pdf",
+                      "destination":  "docs/pdf/Manual_Instalacion_EN.pdf",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/pdf/Manual_Usuario_EN.pdf",
+                      "destination":  "docs/pdf/Manual_Usuario_EN.pdf",
+                      "kind":  "academic-documentation-rights-review-pending"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/01_new_case.png",
+                      "destination":  "docs/screenshots/01_new_case.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/02_home_dark.png",
+                      "destination":  "docs/screenshots/02_home_dark.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/03_evidence_inventory.png",
+                      "destination":  "docs/screenshots/03_evidence_inventory.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/04_integrity_verification.png",
+                      "destination":  "docs/screenshots/04_integrity_verification.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/05_whatsapp_analysis.png",
+                      "destination":  "docs/screenshots/05_whatsapp_analysis.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/06_contacts_groups.png",
+                      "destination":  "docs/screenshots/06_contacts_groups.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/07_multimedia_inventory.png",
+                      "destination":  "docs/screenshots/07_multimedia_inventory.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/08_audio_player.png",
+                      "destination":  "docs/screenshots/08_audio_player.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/09_document_intelligence.png",
+                      "destination":  "docs/screenshots/09_document_intelligence.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/10_geospatial_intelligence.png",
+                      "destination":  "docs/screenshots/10_geospatial_intelligence.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/11_communication_network.png",
+                      "destination":  "docs/screenshots/11_communication_network.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/12_timeline.png",
+                      "destination":  "docs/screenshots/12_timeline.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/13_findings.png",
+                      "destination":  "docs/screenshots/13_findings.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/14_forensic_reports.png",
+                      "destination":  "docs/screenshots/14_forensic_reports.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/15_home_light.png",
+                      "destination":  "docs/screenshots/15_home_light.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/16_english_interface.png",
+                      "destination":  "docs/screenshots/16_english_interface.png",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "Elowen_Documentacion_Publica_Completa.zip!/docs/screenshots/INVENTARIO.csv",
+                      "destination":  "docs/screenshots/INVENTARIO.csv",
+                      "kind":  "synthetic-public-screenshot-or-inventory"
+                  },
+                  {
+                      "source":  "PUBLICATION_CONSENT_RECORD.md",
+                      "destination":  "PUBLICATION_CONSENT_RECORD.md",
+                      "kind":  "reported-consent-record"
+                  },
+                  {
+                      "source":  "demo-data/reduced-no-h264/manifest.json",
+                      "destination":  "demo-data/reduced-no-h264/manifest.json",
+                      "kind":  "reduced-synthetic-demonstration"
+                  },
+                  {
+                      "source":  "demo-data/reduced-no-h264/01_conversations.zip",
+                      "destination":  "demo-data/reduced-no-h264/01_conversations.zip",
+                      "kind":  "reduced-synthetic-demonstration"
+                  },
+                  {
+                      "source":  "demo-data/reduced-no-h264/03_documents.zip",
+                      "destination":  "demo-data/reduced-no-h264/03_documents.zip",
+                      "kind":  "reduced-synthetic-demonstration"
+                  },
+                  {
+                      "source":  "demo-data/reduced-no-h264/04_geospatial.zip",
+                      "destination":  "demo-data/reduced-no-h264/04_geospatial.zip",
+                      "kind":  "reduced-synthetic-demonstration"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/annexes.json",
+                      "destination":  "docs/elowen_report_informe automatizado/annexes.json",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/integrity.json",
+                      "destination":  "docs/elowen_report_informe automatizado/integrity.json",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/manifest.json",
+                      "destination":  "docs/elowen_report_informe automatizado/manifest.json",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/report.html",
+                      "destination":  "docs/elowen_report_informe automatizado/report.html",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/report.pdf",
+                      "destination":  "docs/elowen_report_informe automatizado/report.pdf",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/elowen_logo.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/elowen_logo.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/elowen_logo.svg",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/elowen_logo.svg",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/geospatial_schematic.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/geospatial_schematic.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/multimedia_0b66170485d2c2e79dd61157e934072a.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/multimedia_0b66170485d2c2e79dd61157e934072a.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/multimedia_1aece2e5a27412d715b91e27aa5b90af.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/multimedia_1aece2e5a27412d715b91e27aa5b90af.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/multimedia_3ab5f68affb835735bcd15c69f8c3613.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/multimedia_3ab5f68affb835735bcd15c69f8c3613.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/multimedia_bb339d9e7e501f3ca0834c041d1a43d4.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/multimedia_bb339d9e7e501f3ca0834c041d1a43d4.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/observed_connections.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/observed_connections.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/participant_messages.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/participant_messages.png",
+                      "kind":  "synthetic-example-report"
+                  },
+                  {
+                      "source":  "docs/elowen_report_informe automatizado/assets/timeline_local_day.png",
+                      "destination":  "docs/elowen_report_informe automatizado/assets/timeline_local_day.png",
+                      "kind":  "synthetic-example-report"
+                  }
+              ],
+    "exclusions":  [
+                       "build/**",
+                       "dist/**",
+                       ".venv/**",
+                       "**/__pycache__/**",
+                       "**/*.pyc",
+                       ".pytest_cache/**",
+                       ".ruff_cache/**",
+                       "workspace/**",
+                       "datasets/**",
+                       "*.db",
+                       "*.sqlite*",
+                       "*.log",
+                       "*.pem",
+                       "*.key",
+                       "*.p12",
+                       "packaging/audits/**",
+                       "packaging/R5.4.5_LICENSE_REVIEW.md",
+                       "packaging/THIRD_PARTY_LICENSE_AUDIT.md",
+                       "EXTENSIONS_PROGRESS.md",
+                       "OPENCODE_PROGRESS.md",
+                       "GIT_STATE.txt",
+                       "SOURCE_SNAPSHOT_MANIFEST.json",
+                       "WORKTREE_DIFF.patch",
+                       "HANDOFF_ANTIGRAVITY.md",
+                       ".pytest-tmp/**",
+                       ".pytest-local-check/**",
+                       "tmp/**",
+                       "temp/**",
+                       "assets/icons/elowen.ico",
+                       "**/.venv/**",
+                       "**/build/**",
+                       "**/dist/**",
+                       "**/*.exe",
+                       "**/*.dll",
+                       "**/*.pyd",
+                       "**/*.db",
+                       "**/*.sqlite",
+                       "**/workspace/**",
+                       "**/datasets/**",
+                       "**/credentials/**",
+                       "**/Elowen_R5.4.5_Synthetic_Demo.zip"
+                   ],
+    "knownResourceGap":  "ICO withheld; SVG fallback present. Full demo and H.264 excluded. Reduced synthetic dataset included according to reported consent. No new GUI/functional validation.",
+    "reviewNotes":  [
+                        "Original source ZIP and all 298 manifest entries verified before reconstruction.",
+                        "Historical per-file provenance preserved; scope described in PUBLICATION_CONSENT_RECORD.md.",
+                        "Only documentation, metadata and the reduced synthetic dataset were changed/added; application code unchanged.",
+                        "Guide section 8.1 checked for presence; no claim of functional acceptance.",
+                        "Private investigation data, executables, native DLLs, original ICO and full demo excluded."
+                    ],
+    "targetPolicy":  "Exact requested path is passed privately to the staging tool; no user-specific absolute path is written into the candidate.",
+    "authorizationBasis":  "Reported consent; see PUBLICATION_CONSENT_RECORD.md. No signed declarations supplied in this reconstruction."
+}

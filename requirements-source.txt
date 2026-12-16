@@ -1,0 +1,38 @@
+# Elowen source-mode Windows x64 / CPython 3.12 runtime lock.
+# Exact versions from the R5.4.5 runtime dependency set. This pins versions,
+# not wheel hashes; verify upstream artifact provenance before redistribution.
+# Test, PyInstaller and other build-only packages are not part of this runtime
+# file. PySide6 WebEngine is pinned below as observed in the source install.
+av==19.0.2
+ExifRead==3.5.1
+defusedxml==0.7.1
+pypdf==7.3.1
+python-docx==1.2.0
+openpyxl==3.1.5
+python-pptx==1.0.2
+lxml==6.2.1
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.5
+Pillow==13.0.0
+PySide6==6.12.0
+PySide6_Addons==6.12.0
+PySide6_Essentials==6.12.0
+PySide6_Pdf==6.12.0.140
+PySide6_WebEngine==6.12.0.140
+reportlab==5.1.2
+XlsxWriter==3.3.6
+
+# Resolved runtime dependencies pinned to the versions in the candidate.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pyparsing==3.3.3
+python-dateutil==4.0.0
+et-xmlfile==2.0.0
+typing_extensions==4.16.0
+shiboken6==6.12.0
+tzdata==2026.6
+charset-normalizer==3.5.3

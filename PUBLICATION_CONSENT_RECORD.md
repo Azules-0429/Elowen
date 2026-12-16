@@ -1,0 +1,7 @@
+# Registro de consentimiento comunicado / Reported publication consent
+
+El equipo comunicó durante la preparación del candidato Elowen-GitHub-Final que ambas integrantes autorizaban la publicación del código y recursos propios bajo GPL-3.0-or-later, y la documentación, las capturas y los datos sintéticos propios del conjunto reducido para demostración académica.
+
+Este registro documenta esa comunicación; no reproduce firmas, datos privados ni declaraciones originales, no acredita por sí solo la titularidad y no amplía derechos. La reconstrucción del 16 de diciembre de 2026 utiliza la fuente de Elowen-Source-Final.zip (SHA-256 0df0864d2515e36326a2bbc8d4e843abaf1c662b43730f4491868a051b2b32cf), sin cambios al motor, y los tres ZIP de OPCION_SIN_H264 del paquete de validación independiente. Se mantienen las licencias de terceros. Excluidos: dataset completo, el ICO de origen no acreditado, evidencia privada, binarios y archivos de autorización firmados. Las integrantes deben comprobar que el alcance coincide con sus decisiones antes de publicar.
+
+English: The team reported that both contributors approved source and project-owned assets under GPL-3.0-or-later and publication of their academic documentation, screenshots and reduced synthetic demonstration data. This is a record of reported consent, not a signed declaration or independent proof of ownership. No third-party rights or binary redistribution are granted.

@@ -1,0 +1,1605 @@
+{
+    "schema":  "elowen-public-source-manifest-v2",
+    "candidate":  "Elowen R5.4.5 reconstructed academic GitHub source package",
+    "status":  "RECONSTRUCTED_SOURCE_REPORTED_CONSENT",
+    "publicationAuthorized":  true,
+    "authorizationsRequired":  2,
+    "fileCount":  318,
+    "files":  [
+                  {
+                      "path":  ".gitignore",
+                      "bytes":  765,
+                      "sha256":  "518c0ba4a8e9c264d87d33b8aa9808d6296d08ce3e7b60ef21e93c9576d2ce12"
+                  },
+                  {
+                      "path":  "ASSET_AUTHORIZATION_TEMPLATE.md",
+                      "bytes":  3081,
+                      "sha256":  "66356209677a8a4cdc7b9ff4555e3a8dd862191ae879db2d9ea9dd1a2565eccf"
+                  },
+                  {
+                      "path":  "ASSET_PROVENANCE.csv",
+                      "bytes":  34477,
+                      "sha256":  "bcf74a5079fc00f4a7856f0e04ebbc3d90236ee0d7ac790eab13cf75b70d9f90"
+                  },
+                  {
+                      "path":  "ASSET_PROVENANCE.md",
+                      "bytes":  4419,
+                      "sha256":  "494541ddcbc99de3b9ca43ce1a3a7f080759db0844f643d648407d0293b48411"
+                  },
+                  {
+                      "path":  "assets/cartography/natural-earth-5.1.2/LICENSE.md",
+                      "bytes":  4636,
+                      "sha256":  "2631b5b39b6d1acc56de75235109b5af2dbb4b0ac5a127b6f06185977247fd4b"
+                  },
+                  {
+                      "path":  "assets/cartography/natural-earth-5.1.2/ne_10m_admin_1_states_provinces.geojson",
+                      "bytes":  40726851,
+                      "sha256":  "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5"
+                  },
+                  {
+                      "path":  "assets/cartography/natural-earth-5.1.2/ne_10m_populated_places_simple.geojson",
+                      "bytes":  4932147,
+                      "sha256":  "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f"
+                  },
+                  {
+                      "path":  "assets/cartography/natural-earth-5.1.2/ne_50m_admin_0_countries.geojson",
+                      "bytes":  3083490,
+                      "sha256":  "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb"
+                  },
+                  {
+                      "path":  "assets/cartography/natural-earth-5.1.2/README.md",
+                      "bytes":  2157,
+                      "sha256":  "f8e74cf05b2c9b43c53958abe7a56ae83a4f3d5c8655bec90fc20d468995deb3"
+                  },
+                  {
+                      "path":  "assets/fonts/Elowen-DejaVuSans.ttf",
+                      "bytes":  756072,
+                      "sha256":  "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+                  },
+                  {
+                      "path":  "assets/fonts/Elowen-DejaVuSans-Bold.ttf",
+                      "bytes":  704128,
+                      "sha256":  "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167"
+                  },
+                  {
+                      "path":  "assets/fonts/LICENSE_DEJAVU.txt",
+                      "bytes":  4816,
+                      "sha256":  "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+                  },
+                  {
+                      "path":  "assets/icons/botanical.svg",
+                      "bytes":  1118,
+                      "sha256":  "53b2a1baff888af7bd398de66fa8b741a194b150ee1835912ebe0216580c4e7c"
+                  },
+                  {
+                      "path":  "assets/icons/briefcase_dark.svg",
+                      "bytes":  240,
+                      "sha256":  "b5ee59208101c27aa8162de7fb410b68be3fc261bf9f1547506985b5077a282b"
+                  },
+                  {
+                      "path":  "assets/icons/briefcase_green.svg",
+                      "bytes":  240,
+                      "sha256":  "28bf4ad41ec1e867a1de9483ee81a177569c5bcc70fe7e895688719e0a630efe"
+                  },
+                  {
+                      "path":  "assets/icons/briefcase_light.svg",
+                      "bytes":  240,
+                      "sha256":  "2ad7642305e2825e1266ed22d7d42dbb9a0af0f4dfc9f3633dacbd620399e6c0"
+                  },
+                  {
+                      "path":  "assets/icons/calendar_dark.svg",
+                      "bytes":  243,
+                      "sha256":  "3ece086f3c5d96e7f2ef367013b9084a7578cf33154b3180b3061f1be9366a13"
+                  },
+                  {
+                      "path":  "assets/icons/calendar_green.svg",
+                      "bytes":  243,
+                      "sha256":  "b679feb8fc1527deb27e4a9bb333d18536f2b4e98218684787e39d67dd902178"
+                  },
+                  {
+                      "path":  "assets/icons/calendar_light.svg",
+                      "bytes":  243,
+                      "sha256":  "63fed9aed055b60e23485493a59b072bda85ea3040b661249f2bd2d900464e3d"
+                  },
+                  {
+                      "path":  "assets/icons/chat_dark.svg",
+                      "bytes":  215,
+                      "sha256":  "b48b8c36b5a6dc70974bf9958a116bd53aaedb7be1c960fa9b30e0e5ded88816"
+                  },
+                  {
+                      "path":  "assets/icons/chat_green.svg",
+                      "bytes":  215,
+                      "sha256":  "2818d63afc1c0960e6bf35054a9ad60f288289472e2f3e64ccd9ddec7c6b8cec"
+                  },
+                  {
+                      "path":  "assets/icons/chat_light.svg",
+                      "bytes":  215,
+                      "sha256":  "95cff39a4fa509a26c9233046877cff486bc3288006b29f5c62b050ba0430102"
+                  },
+                  {
+                      "path":  "assets/icons/check_dark.svg",
+                      "bytes":  217,
+                      "sha256":  "2ccaf9df42e353734c756e4daa69b17a973e6133913b51780d01181ffa4e2723"
+                  },
+                  {
+                      "path":  "assets/icons/check_green.svg",
+                      "bytes":  217,
+                      "sha256":  "490cf79f950aa17bd40953120ac33f250aa2f20057cd5b36c3f4a03e72f51251"
+                  },
+                  {
+                      "path":  "assets/icons/check_light.svg",
+                      "bytes":  217,
+                      "sha256":  "d29e43d1f741e597f674e1dad69aebf4dc22308010a832088f9a4b77cb3f959d"
+                  },
+                  {
+                      "path":  "assets/icons/elowen_logo.svg",
+                      "bytes":  941,
+                      "sha256":  "bad08e10e764819f54089be76105b9069db1789d43219ab16af07b2955f9c82f"
+                  },
+                  {
+                      "path":  "assets/icons/folder_dark.svg",
+                      "bytes":  191,
+                      "sha256":  "144426139f35eddcee0200efc8fead3379842e929cbc724a52801a07ece12fb4"
+                  },
+                  {
+                      "path":  "assets/icons/folder_green.svg",
+                      "bytes":  191,
+                      "sha256":  "aa22e85d5246bd1ed72d6762fa1fe9cc02e300990e32afed497378712428036c"
+                  },
+                  {
+                      "path":  "assets/icons/folder_light.svg",
+                      "bytes":  191,
+                      "sha256":  "1e89f7761e35e2753abfaf7ad358fd04e7b8cfcf22db62ff91a9c1c37e66b127"
+                  },
+                  {
+                      "path":  "assets/icons/history_dark.svg",
+                      "bytes":  211,
+                      "sha256":  "2af103bb95749f6a957868c35e505eb198f54469a4e254e1574fa4e8472fa59d"
+                  },
+                  {
+                      "path":  "assets/icons/history_green.svg",
+                      "bytes":  211,
+                      "sha256":  "b69e6c9572be8304e77f82e4faf3080bcafcf852f299c8599273e2cc9966319b"
+                  },
+                  {
+                      "path":  "assets/icons/history_light.svg",
+                      "bytes":  211,
+                      "sha256":  "aaf8e73259d339aa426b52196ec7647c503be6cf9eebf7959d8c71426dc56f6e"
+                  },
+                  {
+                      "path":  "assets/icons/home_dark.svg",
+                      "bytes":  216,
+                      "sha256":  "d084f5105d875e16facf27dc0b49225e728c3156065edf5881f9cb3ebc814091"
+                  },
+                  {
+                      "path":  "assets/icons/home_green.svg",
+                      "bytes":  216,
+                      "sha256":  "8a110a2fd4005b91c2b8d39827efb6c1fde90c9a3e56fc6b4b8cdca1bbf43a78"
+                  },
+                  {
+                      "path":  "assets/icons/home_light.svg",
+                      "bytes":  216,
+                      "sha256":  "cfaf98ea59bed84162d5500eae5ae01d112d9b208713e2764af658bd71f10f80"
+                  },
+                  {
+                      "path":  "assets/icons/image_dark.svg",
+                      "bytes":  272,
+                      "sha256":  "fa5d60d849a16d45148f7eb6eaa565086b2680dbc504790495f8d0606b326e0e"
+                  },
+                  {
+                      "path":  "assets/icons/image_green.svg",
+                      "bytes":  272,
+                      "sha256":  "98cfef7cb1571a61636967cccdd27047777bb0f38297cc6332eda77b58f0156b"
+                  },
+                  {
+                      "path":  "assets/icons/image_light.svg",
+                      "bytes":  272,
+                      "sha256":  "51f1c7692b40da0075866d19a58cf338741453c54e2d38507b8a92495d231fc2"
+                  },
+                  {
+                      "path":  "assets/icons/layers_dark.svg",
+                      "bytes":  223,
+                      "sha256":  "b79ec68f927e6ce45ee95aa1cd364f41a52eb35f14d9538604fd5b06ea654b34"
+                  },
+                  {
+                      "path":  "assets/icons/layers_green.svg",
+                      "bytes":  223,
+                      "sha256":  "1a9ef16e423ea49b4a6a6106d3853e71aeb10ccfdd47546d389e6b86d78d2ad4"
+                  },
+                  {
+                      "path":  "assets/icons/layers_light.svg",
+                      "bytes":  223,
+                      "sha256":  "7138f40d7b9660e785fdb1b0fc3eee9c6667b81ee408fdafd1e84360906de82f"
+                  },
+                  {
+                      "path":  "assets/icons/network_dark.svg",
+                      "bytes":  362,
+                      "sha256":  "9d5c356f5c3b69376ebed04c4e9ae595d305e191bb0424ba70d5c37a46a39e55"
+                  },
+                  {
+                      "path":  "assets/icons/network_green.svg",
+                      "bytes":  362,
+                      "sha256":  "f862f05ec17014830e6bfdd46f0d2e25b2a2238e516e189427f4632783cc1392"
+                  },
+                  {
+                      "path":  "assets/icons/network_light.svg",
+                      "bytes":  362,
+                      "sha256":  "167866ad2da1963c487ac508a8b6b7ee32464393e46cf90407db3d77724b7cb4"
+                  },
+                  {
+                      "path":  "assets/icons/report_dark.svg",
+                      "bytes":  213,
+                      "sha256":  "4d4d5619f2c631cedfefce4330e68aed0338afe8ceefe95d5dbe645fda6d47e1"
+                  },
+                  {
+                      "path":  "assets/icons/report_green.svg",
+                      "bytes":  213,
+                      "sha256":  "95ed4805f1db6353144dbc79a50db10b5339b4edb62f894b7e37f502c2b40b5f"
+                  },
+                  {
+                      "path":  "assets/icons/report_light.svg",
+                      "bytes":  213,
+                      "sha256":  "38bc4fa39da8442a4cba56c26444d4b7a06dfde0306e65423eb239fd7221b555"
+                  },
+                  {
+                      "path":  "assets/icons/search_dark.svg",
+                      "bytes":  214,
+                      "sha256":  "cf2c3225a5fcd89e0f708a952ed566e30733093f24d4be4dab9b5cf072c9f7ce"
+                  },
+                  {
+                      "path":  "assets/icons/search_green.svg",
+                      "bytes":  214,
+                      "sha256":  "1d0f0a1ba9b84a56b17be6a9e585d9a8e9bdf0691dbe33e9b4554490b8b935d8"
+                  },
+                  {
+                      "path":  "assets/icons/search_light.svg",
+                      "bytes":  214,
+                      "sha256":  "1a125a81be674324bdc9638917d33c52257083fbf69aa77efe93778437308fcd"
+                  },
+                  {
+                      "path":  "assets/icons/shield_dark.svg",
+                      "bytes":  233,
+                      "sha256":  "aacc1cf9ee0640aa28a66a1ba2a65e49c032194aaaccc931aa1b9eb9240feff7"
+                  },
+                  {
+                      "path":  "assets/icons/shield_green.svg",
+                      "bytes":  233,
+                      "sha256":  "8a62c360eca0e3ce2e5e9328595776a0a47cc70263ae5932441a4266ead3cc94"
+                  },
+                  {
+                      "path":  "assets/icons/shield_light.svg",
+                      "bytes":  233,
+                      "sha256":  "7797cfb53289cef6fdd95e6976a7b85927cc9a4c592079138e4ee869ff3e9f4d"
+                  },
+                  {
+                      "path":  "assets/icons/users_dark.svg",
+                      "bytes":  268,
+                      "sha256":  "f071f2ff7f203af26fbbc37d48ff3677f262609d796ac9e1d002a7dcad4f9378"
+                  },
+                  {
+                      "path":  "assets/icons/users_green.svg",
+                      "bytes":  268,
+                      "sha256":  "40e35904635e53298003441ee525d868ac6a2fe0324575bde1ca0bbc4aac5f60"
+                  },
+                  {
+                      "path":  "assets/icons/users_light.svg",
+                      "bytes":  268,
+                      "sha256":  "a63e75d22b96126eea912a9317115874bed7549e2b3e120cdd6c4b8be231d1a0"
+                  },
+                  {
+                      "path":  "assets/languages/en.json",
+                      "bytes":  57568,
+                      "sha256":  "67002c04c7a6d55ea8483a6daa5d03e9d3508fc281dbf81186a53d68f274a335"
+                  },
+                  {
+                      "path":  "assets/languages/es.json",
+                      "bytes":  61564,
+                      "sha256":  "e7be614458134987cded5e2886611116b87736a4775bb6502d314c283a38ec81"
+                  },
+                  {
+                      "path":  "assets/languages/report_en.json",
+                      "bytes":  21052,
+                      "sha256":  "d33fa69268ca3fbfcf0e1aced24fa1a04ca7abfa86f860063632def432a4afe5"
+                  },
+                  {
+                      "path":  "assets/languages/report_es.json",
+                      "bytes":  22973,
+                      "sha256":  "d863a9ca4add595fcce8b7f50928485923788913551dbd8236d575bb14eda35e"
+                  },
+                  {
+                      "path":  "assets/styles/forensic_studio.qss",
+                      "bytes":  4256,
+                      "sha256":  "85adf3d6b38fe9eae37af9cc625d32955de5431ccc3d45760ca0379acf550e4d"
+                  },
+                  {
+                      "path":  "assets/styles/main.qss",
+                      "bytes":  7281,
+                      "sha256":  "8c859ef358c8cabb86c0ddd05393d80bc64deae588f96743681130a55f445423"
+                  },
+                  {
+                      "path":  "create_assets.py",
+                      "bytes":  4420,
+                      "sha256":  "e57ff69a76db310c450e4c1d45eeffb5e95abcf184c717ecab970e51e8fec5e2"
+                  },
+                  {
+                      "path":  "demo-data/reduced-no-h264/01_conversations.zip",
+                      "bytes":  1566,
+                      "sha256":  "d6c8e961b80d5be4784fcf7ce11676bf179af39aac6a188ac78e10f77cb79283"
+                  },
+                  {
+                      "path":  "demo-data/reduced-no-h264/03_documents.zip",
+                      "bytes":  62481,
+                      "sha256":  "0464145e432562dfa26e866941c0d2310c9f815414f97b1432af7383ea7e9d5b"
+                  },
+                  {
+                      "path":  "demo-data/reduced-no-h264/04_geospatial.zip",
+                      "bytes":  2977,
+                      "sha256":  "122135a7f3792e6917d5d8e0379ca418f367d940a2e6c1e2370b80f27dca0b74"
+                  },
+                  {
+                      "path":  "demo-data/reduced-no-h264/manifest.json",
+                      "bytes":  1191,
+                      "sha256":  "575b04001e266a1fdce2e60452011f82226047d28801456f9f0f7ffcb1cfdc95"
+                  },
+                  {
+                      "path":  "docs/ACADEMIC_COMPLIANCE.md",
+                      "bytes":  13343,
+                      "sha256":  "eca92bdb5c88c0f3f99f0b46de2cf90e254579a2292e2129088aaa80c7e5029d"
+                  },
+                  {
+                      "path":  "docs/ARCHITECTURE.md",
+                      "bytes":  23772,
+                      "sha256":  "25c8edd9b17c257c0e368e23ea751b882f64a46ff214ec889001d18719a8b583"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/annexes.json",
+                      "bytes":  118036,
+                      "sha256":  "429883006ade50ebf25bc8bd3b658c57dbb7ee427c02d25b49f82c05873750ca"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/elowen_logo.png",
+                      "bytes":  36592,
+                      "sha256":  "741ecfb8e168ad2220097aba215d2f4c6225f192c841696a3db0acf813e2c348"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/elowen_logo.svg",
+                      "bytes":  941,
+                      "sha256":  "bad08e10e764819f54089be76105b9069db1789d43219ab16af07b2955f9c82f"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/geospatial_schematic.png",
+                      "bytes":  127108,
+                      "sha256":  "f9ff587e61bd0894ae8e37f73edfef9994504dbfd3b1d7b54a40be54f19d45a5"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/multimedia_0b66170485d2c2e79dd61157e934072a.png",
+                      "bytes":  9784,
+                      "sha256":  "8cc2a99e2d9997dc3fb4a53e32f9d77939a8becaae9a270fd4a0806b636ba608"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/multimedia_1aece2e5a27412d715b91e27aa5b90af.png",
+                      "bytes":  14390,
+                      "sha256":  "0887ac87c2e69b0b576e8bd506811f445ef96b23312a0f03985132f242df93d4"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/multimedia_3ab5f68affb835735bcd15c69f8c3613.png",
+                      "bytes":  9422,
+                      "sha256":  "a5ed71d90cc7da55e78622bbbd573c736812c6f32eb72d52c87443ddf8c40cb5"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/multimedia_bb339d9e7e501f3ca0834c041d1a43d4.png",
+                      "bytes":  14021,
+                      "sha256":  "b9152f640a67750cb1b44a4069cd953d2464be693b7f8e4e2686bb32e90f6dcf"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/observed_connections.png",
+                      "bytes":  21397,
+                      "sha256":  "04ee00ba105e7403dce0bfbfacd0afda379ef9310bc361db921a2aa36348490a"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/participant_messages.png",
+                      "bytes":  20651,
+                      "sha256":  "165b5973d6c2fa1b2db566050290a9b55de31fe3f88b0245eedc24c5d5c41184"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/assets/timeline_local_day.png",
+                      "bytes":  24895,
+                      "sha256":  "5931ae85c03af0ad6f56b327c0ef6b10d9e4ee3c49cda6c12158a552bf7a6617"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/integrity.json",
+                      "bytes":  1999,
+                      "sha256":  "317404fcc7cf5b8b2fb2e3f73ac59a6953f1b85a415e24f91c423f1be3dd0587"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/manifest.json",
+                      "bytes":  2512,
+                      "sha256":  "873048a2a4dd29bb8d636e1cebe6206183f25cee66c0d3b43a04bb9e0ecc453a"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/report.html",
+                      "bytes":  55186,
+                      "sha256":  "1129764f5f6c94f5c2f064cc6b4658fc23e1a8c2ae9bba7297f5163c79178a36"
+                  },
+                  {
+                      "path":  "docs/elowen_report_informe automatizado/report.pdf",
+                      "bytes":  409975,
+                      "sha256":  "449de00599e4d29e319809bcbd47cf47671aa261dd48fed65df0dad44cfc591f"
+                  },
+                  {
+                      "path":  "docs/en/INSTALLATION.md",
+                      "bytes":  9094,
+                      "sha256":  "653195efc4700cd1548f0e2340a4a58c7d072d97d76699e2bbf179a0cfa7dae3"
+                  },
+                  {
+                      "path":  "docs/en/USER_MANUAL.md",
+                      "bytes":  16029,
+                      "sha256":  "bac0b175dc199973f7e80d97ff75a5716bc54d873b5018a68d1443a4eca9ab69"
+                  },
+                  {
+                      "path":  "docs/es/ACADEMIC_SUBMISSION_STATUS.md",
+                      "bytes":  1386,
+                      "sha256":  "23d4774c48288b7bb5f334381340d1ae4718242b10928233709b081dbb9abc3c"
+                  },
+                  {
+                      "path":  "docs/es/INDEPENDENT_VALIDATION.md",
+                      "bytes":  7173,
+                      "sha256":  "ff3313021319c74f41c96501f2f5e263939016dbf54790cee043a94d8c4227ff"
+                  },
+                  {
+                      "path":  "docs/es/INSTALLATION.md",
+                      "bytes":  9788,
+                      "sha256":  "7606e4d7521f346a4df573420f82c45685350830a0217e26989c1045086b7f75"
+                  },
+                  {
+                      "path":  "docs/es/PUBLIC_SCREENSHOTS.md",
+                      "bytes":  2350,
+                      "sha256":  "e2599d4bcd262f791b0717481e367a9928e7ff9341e93e5719b566f2fa7ca3f8"
+                  },
+                  {
+                      "path":  "docs/es/USER_MANUAL.md",
+                      "bytes":  17513,
+                      "sha256":  "f67c364f1f2f7525c95d27b15b92380e5ab0562c7461941514aae587ca3f62db"
+                  },
+                  {
+                      "path":  "docs/FORENSIC_METHODOLOGY.md",
+                      "bytes":  7876,
+                      "sha256":  "cd37260aad0558223f987664a6d499e618e90de511b4236ad5e910409e00d5ac"
+                  },
+                  {
+                      "path":  "docs/FORENSIC_STUDIO_DESIGN.md",
+                      "bytes":  6216,
+                      "sha256":  "48091d74b00ca8236545db6c4373d9b1a574f165b265f5263eddfd28d9ac4565"
+                  },
+                  {
+                      "path":  "docs/GEOSPATIAL_INTELLIGENCE.md",
+                      "bytes":  8803,
+                      "sha256":  "c64cd2bd8a93db6e8dbb94f9a7a8892f50e41ec21a756999c787b2d31328a207"
+                  },
+                  {
+                      "path":  "docs/Guia_Visual_Elowen.docx",
+                      "bytes":  8974584,
+                      "sha256":  "4b0b9a2cddb95764be27b2ddcd5031d124374113b73cc5b54234ff7a324c9a5a"
+                  },
+                  {
+                      "path":  "docs/INTELLIGENCE_ENGINE.md",
+                      "bytes":  16599,
+                      "sha256":  "4216ba5f2b5b1fdb8ffd698776df8fe843b9c113f13751c8dd1a6d9344eba8f3"
+                  },
+                  {
+                      "path":  "docs/MULTIMEDIA_ENGINE.md",
+                      "bytes":  10392,
+                      "sha256":  "3a22b81eaf33b77d9826db1f557aa2195317a9ff9de8da9899560b07edd79b0c"
+                  },
+                  {
+                      "path":  "docs/PARSER_SPECIFICATION.md",
+                      "bytes":  5979,
+                      "sha256":  "c05508e1daeedb717589c18e61ac6d112694a2e7ff25e1350bad6f51c86e3c90"
+                  },
+                  {
+                      "path":  "docs/pdf/Guia_Visual_Elowen.pdf",
+                      "bytes":  3337476,
+                      "sha256":  "ce9aecc4c1eb1171914703c425d7d208c6406571802c36cd04e5ed96f06ff755"
+                  },
+                  {
+                      "path":  "docs/pdf/Manual_Instalacion_EN.pdf",
+                      "bytes":  39249,
+                      "sha256":  "79f0b8610173d90ecef818be72069b38ff143592e283fd8d73b556982bf566d3"
+                  },
+                  {
+                      "path":  "docs/pdf/Manual_Instalacion_ES.pdf",
+                      "bytes":  39526,
+                      "sha256":  "1839b17b6417d128166ad68e04866de6e3f05436493f96892878372e22db87c9"
+                  },
+                  {
+                      "path":  "docs/pdf/Manual_Usuario_EN.pdf",
+                      "bytes":  12130176,
+                      "sha256":  "ba998348206263ed3161107979afa38a63ca540d1287a184b0e0e7b303d9da89"
+                  },
+                  {
+                      "path":  "docs/pdf/Manual_Usuario_ES.pdf",
+                      "bytes":  12131521,
+                      "sha256":  "eb1b242ae88d49b592671eef5406f675269f9f116df9e8dad6e4364cae9bef70"
+                  },
+                  {
+                      "path":  "docs/Protocolo_Validacion_Independiente.docx",
+                      "bytes":  40790,
+                      "sha256":  "be2ce34324e842500dc5e6a7a1e3e9a24f61f72ecf9ca1273693c7a9c01a7ab0"
+                  },
+                  {
+                      "path":  "docs/REQUIREMENTS.md",
+                      "bytes":  2990,
+                      "sha256":  "0ed49f352de989a3cffe04de4b49babfd1da05d7a86d60f914d0395b3f309cd8"
+                  },
+                  {
+                      "path":  "docs/screenshots/01_new_case.png",
+                      "bytes":  381219,
+                      "sha256":  "71188d217309b78ccc790dde894d5fab0f439c3ad37da16b7683af824321d4fd"
+                  },
+                  {
+                      "path":  "docs/screenshots/02_home_dark.png",
+                      "bytes":  375354,
+                      "sha256":  "cae6fef9bd387cd05b17cc053eb0d49cfd28e6bafd1b4c327a50c57a25a8e031"
+                  },
+                  {
+                      "path":  "docs/screenshots/03_evidence_inventory.png",
+                      "bytes":  505293,
+                      "sha256":  "97e3331eef7fd75b8d797cd130ccea52020697a4685b37e34dcd0a597fc0e499"
+                  },
+                  {
+                      "path":  "docs/screenshots/04_integrity_verification.png",
+                      "bytes":  560923,
+                      "sha256":  "0da60d3f9bfe5acae6aad0d8aa561a623407f609216efef44eaafc65122fb21d"
+                  },
+                  {
+                      "path":  "docs/screenshots/05_whatsapp_analysis.png",
+                      "bytes":  672699,
+                      "sha256":  "1647332d279505282425c791c7f10d770070465f451c6fcf03a6316e33c7da87"
+                  },
+                  {
+                      "path":  "docs/screenshots/06_contacts_groups.png",
+                      "bytes":  534648,
+                      "sha256":  "33aaa5d003b188c6c1437c9888b9d5d69e853beec3e2e0b1c6c5252860d802b4"
+                  },
+                  {
+                      "path":  "docs/screenshots/07_multimedia_inventory.png",
+                      "bytes":  663794,
+                      "sha256":  "f3b65870b8675e6907b0abb20047a422b06121b4a5522587484ea74d45911d1a"
+                  },
+                  {
+                      "path":  "docs/screenshots/08_audio_player.png",
+                      "bytes":  718292,
+                      "sha256":  "ede2112db8a93b08659fdbfb42e11037cbae5e74f494966e0a566e08479fba3e"
+                  },
+                  {
+                      "path":  "docs/screenshots/09_document_intelligence.png",
+                      "bytes":  612799,
+                      "sha256":  "e05a4186f85efc61c0f954ea90c7bc0646e1c9a76256db73a8d2abd32444af3c"
+                  },
+                  {
+                      "path":  "docs/screenshots/10_geospatial_intelligence.png",
+                      "bytes":  801357,
+                      "sha256":  "2a01ff8ac5ed833fb4ea206ec6408af69ba90b72925f002c475d09596a82e46d"
+                  },
+                  {
+                      "path":  "docs/screenshots/11_communication_network.png",
+                      "bytes":  604664,
+                      "sha256":  "26be3b02ee021b3bd6e067cbfb754e9c5d104b0b113aaca02a3c009e007bb975"
+                  },
+                  {
+                      "path":  "docs/screenshots/12_timeline.png",
+                      "bytes":  624910,
+                      "sha256":  "9d812e8acf16de2fe81d038245bb7a4fca835b1d2a4d9b574a70a886f4bb37c4"
+                  },
+                  {
+                      "path":  "docs/screenshots/13_findings.png",
+                      "bytes":  689286,
+                      "sha256":  "3b4526a47e08a6765c0acf5c321a69d2d961767e2774a959d251c3f5e46ec96d"
+                  },
+                  {
+                      "path":  "docs/screenshots/14_forensic_reports.png",
+                      "bytes":  474240,
+                      "sha256":  "4c8639193824686b605005f08a79ba65d31d8df165b9f72062df59c2504c5603"
+                  },
+                  {
+                      "path":  "docs/screenshots/15_home_light.png",
+                      "bytes":  391249,
+                      "sha256":  "f12a722bdc5a5dc3814d602dafc460ac23faa03e29a12359f0c59b5910112158"
+                  },
+                  {
+                      "path":  "docs/screenshots/16_english_interface.png",
+                      "bytes":  395273,
+                      "sha256":  "aaf54b25917bea115c5b22de185e5b649973afc2c8af4ac58865bd3b5287e044"
+                  },
+                  {
+                      "path":  "docs/screenshots/INVENTARIO.csv",
+                      "bytes":  4940,
+                      "sha256":  "db9f6bd8ab5738a83a0c08bd9a567826340fa89fee2fd0ab6fb521c3227664c7"
+                  },
+                  {
+                      "path":  "docs/SOURCE_INSTALL_WINDOWS.md",
+                      "bytes":  3402,
+                      "sha256":  "95319cefdc9967e6380b9355fbf3e874229c83d94520f52f7e0dc41816f67aa1"
+                  },
+                  {
+                      "path":  "docs/SUPPORTED_FORMATS.md",
+                      "bytes":  14121,
+                      "sha256":  "d1bea4f83e86f031e0118c41a42ac07a1869a0585ae00b06c8afecd0d8354b97"
+                  },
+                  {
+                      "path":  "docs/SYNTHETIC_PUBLIC_DATASET.md",
+                      "bytes":  1502,
+                      "sha256":  "03268d2fef5d1632bb32338a6c5f1450ed9cfbecfc13e0b3d1fedc9875801e4d"
+                  },
+                  {
+                      "path":  "docs/TERMINOLOGY_GLOSSARY.md",
+                      "bytes":  3559,
+                      "sha256":  "7a4fa0d83b54d5e5f36f62182246e78793b557ab988c867e0ec760019861344f"
+                  },
+                  {
+                      "path":  "docs/TRACEABILITY_MATRIX.md",
+                      "bytes":  42066,
+                      "sha256":  "5c3bde6d194faaf622bd556315dce1fbbc44c8e9a287aa1f84376d3b2cbdd7ce"
+                  },
+                  {
+                      "path":  "elowen/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/analysis/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/analysis/artifact_extractor.py",
+                      "bytes":  5960,
+                      "sha256":  "2d14859a2c2a66fea04a7f0030c4852d9b8fd89058785bba88f880c632a3cf55"
+                  },
+                  {
+                      "path":  "elowen/analysis/cartography.py",
+                      "bytes":  11938,
+                      "sha256":  "93e22b83f6c352850f8751faaa074639a859e1ca77c53ee1dab051d27b52076b"
+                  },
+                  {
+                      "path":  "elowen/analysis/communication_analyzer.py",
+                      "bytes":  10291,
+                      "sha256":  "fcfb8f8349417b3e668ee95d0cb1ca15181a681fbb3ece5ec230302083d384d0"
+                  },
+                  {
+                      "path":  "elowen/analysis/correlation_engine.py",
+                      "bytes":  1345,
+                      "sha256":  "8bd31f55b8948da70b7c646fc26d85c5b53c054ac8ad147e2ceeeeb5f68f62a4"
+                  },
+                  {
+                      "path":  "elowen/analysis/documents/__init__.py",
+                      "bytes":  541,
+                      "sha256":  "b6bc3a87df04b2da0a8528709028d6bbf41de4b1326b99f3f4c9785834138d34"
+                  },
+                  {
+                      "path":  "elowen/analysis/documents/contracts.py",
+                      "bytes":  2904,
+                      "sha256":  "4a1fcf665717937fbf7c03c3a45c259960e8cb550e59218b7f6726f79f7a448c"
+                  },
+                  {
+                      "path":  "elowen/analysis/documents/detection.py",
+                      "bytes":  6724,
+                      "sha256":  "311ee1d240084d5c632832b9bc1b90fd127b1c7d73a5e6abf21b893d85d520f0"
+                  },
+                  {
+                      "path":  "elowen/analysis/documents/extractors.py",
+                      "bytes":  15401,
+                      "sha256":  "5b06f2aea25511b3aae7d6dc21d99dae4316570f0fcaff407d393d8f0636072d"
+                  },
+                  {
+                      "path":  "elowen/analysis/documents/pdf_renderer.py",
+                      "bytes":  3474,
+                      "sha256":  "eeacf1baa3b54e16e399d83bb8a8544180a3233d7f3b812dd043215685cdc5b9"
+                  },
+                  {
+                      "path":  "elowen/analysis/findings_manager.py",
+                      "bytes":  12271,
+                      "sha256":  "447b32f8cf1b5c132fdc63b07d2b44545efba8711d1af16fb8485f7df3a5b1cc"
+                  },
+                  {
+                      "path":  "elowen/analysis/geospatial_engine.py",
+                      "bytes":  14132,
+                      "sha256":  "b11d2af3ee04d95128e7bb7f01bf9480199c25b4ba5a347b533bca035f51b896"
+                  },
+                  {
+                      "path":  "elowen/analysis/intelligence_engine.py",
+                      "bytes":  60355,
+                      "sha256":  "ad72aeb3b571926402cc73181e8e936af71ef0993bccf136ce145594832bb8e2"
+                  },
+                  {
+                      "path":  "elowen/analysis/media_pipeline.py",
+                      "bytes":  39188,
+                      "sha256":  "f1f9872051e7ca35c14fa521ec94ffdf6a037d98a44494821f76ce6471e5486f"
+                  },
+                  {
+                      "path":  "elowen/analysis/multimedia_analyzer.py",
+                      "bytes":  5004,
+                      "sha256":  "393de778b02452c2efa7550149b22c9396f7afb67bffc9d0013f32ff5cac326d"
+                  },
+                  {
+                      "path":  "elowen/analysis/pattern_detector.py",
+                      "bytes":  18786,
+                      "sha256":  "7ee62b28488e2c1d8832c29f6446e0439c815628e5bbe8e20e672219e6799c0c"
+                  },
+                  {
+                      "path":  "elowen/analysis/vcard_parser.py",
+                      "bytes":  3969,
+                      "sha256":  "5809ee1a3dd7553e1f917ca06eb05aeaf346f6c7b25d9a6294e62f06749df841"
+                  },
+                  {
+                      "path":  "elowen/application/__init__.py",
+                      "bytes":  61,
+                      "sha256":  "91107987fc5d32c74decb8f7a8a3fba9464eb00b20d532b10d82498e6f61e995"
+                  },
+                  {
+                      "path":  "elowen/application/container.py",
+                      "bytes":  3419,
+                      "sha256":  "424434e46b652c8d416e755e65564cf90a3e47eda8c01a25f80cf52d8368e8e4"
+                  },
+                  {
+                      "path":  "elowen/application/document_service.py",
+                      "bytes":  14296,
+                      "sha256":  "01bc9ba386f51b76ac9a33ad02af96b13fc96ce3dd878ce2c93bda5309b9eadc"
+                  },
+                  {
+                      "path":  "elowen/application/geospatial_service.py",
+                      "bytes":  8329,
+                      "sha256":  "e5cd87b72b1a424fd23e21c21b80027181ebc2051233ed6794c85eb218802f34"
+                  },
+                  {
+                      "path":  "elowen/application/investigation_context.py",
+                      "bytes":  3269,
+                      "sha256":  "31d9bf7c8b4d89ae7028d26d371da7790be8edb9379953d9165dd9e246b87085"
+                  },
+                  {
+                      "path":  "elowen/application/multimedia_navigation.py",
+                      "bytes":  1512,
+                      "sha256":  "a789891ae4d792c8cdc13166e3d86fb13924d34a880018737613b334afda208a"
+                  },
+                  {
+                      "path":  "elowen/application/multimedia_service.py",
+                      "bytes":  17260,
+                      "sha256":  "73338070170ae586a4c08e5413b4df38e7476f38157a414a6dff7fa03d7bf1bf"
+                  },
+                  {
+                      "path":  "elowen/application/operation_coordinator.py",
+                      "bytes":  33549,
+                      "sha256":  "83d36005acb1b3af14c2adfb74aa1bd9ecbcb455fead71f54164e6bf2fe3656e"
+                  },
+                  {
+                      "path":  "elowen/config.py",
+                      "bytes":  1286,
+                      "sha256":  "256172f617bb316d10fe96f130c8813a2a60819a087cbe338d55e754d1aa3d97"
+                  },
+                  {
+                      "path":  "elowen/core/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/core/analysis_manager.py",
+                      "bytes":  31239,
+                      "sha256":  "e2a760327bf8ad9a592698e08b535c8a14547702a831e42d94435d508d319880"
+                  },
+                  {
+                      "path":  "elowen/core/audit_manager.py",
+                      "bytes":  14745,
+                      "sha256":  "00c485b96a1ad9e7009b6c4a762622d335426f7c3a7b9f670894ed3669df1985"
+                  },
+                  {
+                      "path":  "elowen/core/case_manager.py",
+                      "bytes":  5576,
+                      "sha256":  "5b6d8ad293723cb8dca3adcc708d08b4d9db6d0180773b2cef38611b3748af88"
+                  },
+                  {
+                      "path":  "elowen/core/evidence_manager.py",
+                      "bytes":  15541,
+                      "sha256":  "119b95332f29964aa832a2e99db2bdacc38bdc328f9dfd677f22a0c5c1d441b2"
+                  },
+                  {
+                      "path":  "elowen/core/integrity.py",
+                      "bytes":  1439,
+                      "sha256":  "11973df77e9836ed1bac9947529cd770a6c58224fd8a4da57d0dd1821a66eb55"
+                  },
+                  {
+                      "path":  "elowen/core/work_copy_manager.py",
+                      "bytes":  12127,
+                      "sha256":  "993a45cc71e0850dd61a8f71da0d61889df28f6034481b4366e933b1de931d1e"
+                  },
+                  {
+                      "path":  "elowen/database/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/database/analysis_schema.py",
+                      "bytes":  6140,
+                      "sha256":  "e4b2a0f9b3c40c32f0dc6c6e092593804cc7b2026b8dfb2b7899949f142a2e55"
+                  },
+                  {
+                      "path":  "elowen/database/audit_schema.py",
+                      "bytes":  1433,
+                      "sha256":  "98a39732c1783e1ab745c8bc93a67acfb4aa1542dd3b8f751b7a10ead818a234"
+                  },
+                  {
+                      "path":  "elowen/database/connection.py",
+                      "bytes":  494,
+                      "sha256":  "3d526c7220227e99f698d7d23a827603f11189ec67d6beea6f193629fa83bc1d"
+                  },
+                  {
+                      "path":  "elowen/database/evidence_schema.py",
+                      "bytes":  1173,
+                      "sha256":  "4b1533564f8f54f90ec41eefdd1007c53e7a62820832788e2a77b3541e5a0b39"
+                  },
+                  {
+                      "path":  "elowen/database/intelligence_schema.py",
+                      "bytes":  6335,
+                      "sha256":  "e67a98f4c4f15ccb9f3099cf321760747a922ebffe1a51d62277d837036378b1"
+                  },
+                  {
+                      "path":  "elowen/database/migrations.py",
+                      "bytes":  9279,
+                      "sha256":  "179fd7f5884e96a3f8a5766c8ecf4e861a09127f7e9729a8ba72e5a0666239e3"
+                  },
+                  {
+                      "path":  "elowen/database/schema.py",
+                      "bytes":  775,
+                      "sha256":  "39ffa6101717ce2038400d6c48a4996df1631ac41bbd66bdf470e3a53126319f"
+                  },
+                  {
+                      "path":  "elowen/database/work_copy_schema.py",
+                      "bytes":  1051,
+                      "sha256":  "139f15ece7bf53e9074f1c1afaf08484f8d7e4ebb33d472e9b150909a17a4e17"
+                  },
+                  {
+                      "path":  "elowen/domain/__init__.py",
+                      "bytes":  57,
+                      "sha256":  "f04dd8cab9507b054721b9894b5a9787c2803397acb31420bfd6fe44ec368669"
+                  },
+                  {
+                      "path":  "elowen/domain/contracts.py",
+                      "bytes":  13606,
+                      "sha256":  "e6bc24179be5908fa7f976909d2da1a869cfae1690ec4109aafb6e2481f20b50"
+                  },
+                  {
+                      "path":  "elowen/domain/geospatial.py",
+                      "bytes":  4641,
+                      "sha256":  "267a2ab96b40a486ec3efb5e911425b0220a4af05329005d9ba4e924d9903e1e"
+                  },
+                  {
+                      "path":  "elowen/infrastructure/__init__.py",
+                      "bytes":  71,
+                      "sha256":  "e246a64be4fc8586948ae21f814a6316dbdd26841cf17dd25fe0686d52b3be31"
+                  },
+                  {
+                      "path":  "elowen/infrastructure/repositories/__init__.py",
+                      "bytes":  54,
+                      "sha256":  "c00c00d6c81f393f47a5922cd6805215e8c7c6275ca3ac2999d35a9e346dd2c2"
+                  },
+                  {
+                      "path":  "elowen/infrastructure/repositories/document_repository.py",
+                      "bytes":  2975,
+                      "sha256":  "45d1413b7dca659d190043e67a191cd56bfcea0ce52ed77bc7b8e9d8f2b02fc6"
+                  },
+                  {
+                      "path":  "elowen/infrastructure/repositories/geospatial_repository.py",
+                      "bytes":  9297,
+                      "sha256":  "8c3c7092e9140053b30cbfb28181b088e899d9aa7c1009bc783174de9b64c896"
+                  },
+                  {
+                      "path":  "elowen/infrastructure/repositories/multimedia_repository.py",
+                      "bytes":  8667,
+                      "sha256":  "012effe17047084246f77ac6d21d3d7c201a9b6dd855ab05b1613dc714b789ff"
+                  },
+                  {
+                      "path":  "elowen/parsers/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/parsers/whatsapp_txt.py",
+                      "bytes":  10106,
+                      "sha256":  "522f8b716a3d8f1fd4a246010bbe424e9c760b69a9345d765d8be0e8173c08d3"
+                  },
+                  {
+                      "path":  "elowen/parsers/whatsapp_zip.py",
+                      "bytes":  6480,
+                      "sha256":  "cf276618a856030feda2fe4602db52c8d6dd1f116447a9091161a8f1ff3e66ba"
+                  },
+                  {
+                      "path":  "elowen/reports/__init__.py",
+                      "bytes":  134,
+                      "sha256":  "9a873864adfef7bf6771ec93a9e69a044a93aae3ae3fc47f51f1ef0d82103057"
+                  },
+                  {
+                      "path":  "elowen/reports/report_engine.py",
+                      "bytes":  116173,
+                      "sha256":  "2fc65a4e58a98b2217878b5786155c986a82cd9705019717cc184fce960cbcd9"
+                  },
+                  {
+                      "path":  "elowen/ui/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/ui/analysis_page.py",
+                      "bytes":  58530,
+                      "sha256":  "25fbef91024886d3e2bc8fd75a966afd9ad6cfd2e7a775e1c2f184268b0e9bc1"
+                  },
+                  {
+                      "path":  "elowen/ui/app_identity.py",
+                      "bytes":  1559,
+                      "sha256":  "d1801a578d2261b7fb8861acd05c0700bdabdc77919a1a2652d092b707fb4887"
+                  },
+                  {
+                      "path":  "elowen/ui/audit_page.py",
+                      "bytes":  16453,
+                      "sha256":  "1fe7d0cd110b2dabfca6d4b07a1887a6ed7f38c7a5708e00e9e324a940a1bab0"
+                  },
+                  {
+                      "path":  "elowen/ui/case_dialog.py",
+                      "bytes":  5764,
+                      "sha256":  "533eefd8c5fa3a6dbd9e21166db0c5c338551304f88528a8ef79ac10d40ddfc8"
+                  },
+                  {
+                      "path":  "elowen/ui/design/__init__.py",
+                      "bytes":  61,
+                      "sha256":  "62609c5873f8f3a008e73c304b40ad0991f12932e569e7b7ea13e6d70f54d828"
+                  },
+                  {
+                      "path":  "elowen/ui/design/layout_widgets.py",
+                      "bytes":  6711,
+                      "sha256":  "b6034b7b95a91648b142cb2e858f2dc31ca18de5e2d76ac50e425b99f164206e"
+                  },
+                  {
+                      "path":  "elowen/ui/design/metrics.py",
+                      "bytes":  6730,
+                      "sha256":  "8d708468c3884aec8ea2ef41294cf0dd9308f56e69602c3789c1eac6e85d7431"
+                  },
+                  {
+                      "path":  "elowen/ui/design/tokens.py",
+                      "bytes":  1126,
+                      "sha256":  "c56b94c99243cf3f2fd482adfa9ecf9efbe584cc2385cc54b7550b63cc266b89"
+                  },
+                  {
+                      "path":  "elowen/ui/documents_page.py",
+                      "bytes":  37087,
+                      "sha256":  "c71bf0d6a5ce644b2af59aa3cdf6e4ed0e92b2b9c79b3e78dfa417c1e18390c5"
+                  },
+                  {
+                      "path":  "elowen/ui/evidence_page.py",
+                      "bytes":  32339,
+                      "sha256":  "506f7e488b3472abc1ba327215285ef7b3ce2d1d70c6b6f14ca507fd2177f85f"
+                  },
+                  {
+                      "path":  "elowen/ui/geospatial_page.py",
+                      "bytes":  45555,
+                      "sha256":  "c82b817e9388bb903f51a4dd3e1723c5abec3137b33dfa34560163bd46d311a0"
+                  },
+                  {
+                      "path":  "elowen/ui/intelligence_page.py",
+                      "bytes":  228248,
+                      "sha256":  "ed544c08e3565a9e3679f242bc10bcc51506573de346bf657258f35f5e2c8d79"
+                  },
+                  {
+                      "path":  "elowen/ui/language_manager.py",
+                      "bytes":  3146,
+                      "sha256":  "1948a40886d6d201ec1d12048d8f97c1a7dc3666276e7b2ce3b76e28499a949e"
+                  },
+                  {
+                      "path":  "elowen/ui/main_window.py",
+                      "bytes":  55965,
+                      "sha256":  "df03da40ef578bdd8050749ee8bac7ee2575c1d24db6fc8651f66be8cb95c0a3"
+                  },
+                  {
+                      "path":  "elowen/ui/media_navigation.py",
+                      "bytes":  409,
+                      "sha256":  "73a774ee1bf6405d477bbac90100698a5a629b88a7ea803817ae9ab956de15ad"
+                  },
+                  {
+                      "path":  "elowen/ui/notifications.py",
+                      "bytes":  1467,
+                      "sha256":  "dfff3fd899080d661cb61d96840192baeefdec61be4089c0e403527d9d48350b"
+                  },
+                  {
+                      "path":  "elowen/ui/reports_page.py",
+                      "bytes":  15048,
+                      "sha256":  "c8c5e6b8cccdda8ef7a376a6c44cd4e945cc5674361e278fd43510b5949be1f2"
+                  },
+                  {
+                      "path":  "elowen/ui/table_utils.py",
+                      "bytes":  768,
+                      "sha256":  "73c0f4d00de63708ca4d26a79577a192f21d2bbab8fbb0a9b90101408bbc149e"
+                  },
+                  {
+                      "path":  "elowen/ui/task_runner.py",
+                      "bytes":  2682,
+                      "sha256":  "6c46c63bd25b1faa87893039c45b5afb360dc747e54a6505f111855c930b1418"
+                  },
+                  {
+                      "path":  "elowen/ui/theme_manager.py",
+                      "bytes":  2665,
+                      "sha256":  "ec305bcac36b9aeb759bbb5a6b45790fc9e2c4243c3ad654adfb5bdc1dc264c7"
+                  },
+                  {
+                      "path":  "elowen/utils/__init__.py",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "elowen/utils/e_validation_scenarios.py",
+                      "bytes":  8156,
+                      "sha256":  "e37d20e379ae9e934b9db610b1bdd3b17148986f28c7dad83bad4d1a016e70ec"
+                  },
+                  {
+                      "path":  "elowen/utils/synthetic_geospatial.py",
+                      "bytes":  2667,
+                      "sha256":  "264e1de542d7215942020e0d31503981cf437b77dbb702832f8924fbc669e3de"
+                  },
+                  {
+                      "path":  "elowen/utils/synthetic_multimedia.py",
+                      "bytes":  13957,
+                      "sha256":  "e0744f89100b1a39d4f26ecec07eade626bc41af7d1c401ca3aacd205a06ff79"
+                  },
+                  {
+                      "path":  "elowen/utils/synthetic_scenarios.py",
+                      "bytes":  5938,
+                      "sha256":  "44d3e4ea6d9fb047c8d33213147c210de578adc96679d447ff80ded61aeae2bd"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "bytes":  35667,
+                      "sha256":  "c63b8bd16e3dc14533e5ba81a24d6a105602e81bc68234a369dbe9a66f68a308"
+                  },
+                  {
+                      "path":  "LICENSES/gnu/GPL-2.0.txt",
+                      "bytes":  17984,
+                      "sha256":  "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+                  },
+                  {
+                      "path":  "LICENSES/gnu/LGPL-2.1.txt",
+                      "bytes":  26419,
+                      "sha256":  "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+                  },
+                  {
+                      "path":  "LICENSES/gnu/LGPL-3.0.txt",
+                      "bytes":  7652,
+                      "sha256":  "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+                  },
+                  {
+                      "path":  "LICENSES/gnu/LICENSE_SHA256.csv",
+                      "bytes":  399,
+                      "sha256":  "4d90fddc14b984d2f5f83e4642f4dd8478763555351d092fd8cea40eeba072d6"
+                  },
+                  {
+                      "path":  "LICENSES/gnu/README.md",
+                      "bytes":  873,
+                      "sha256":  "cf6b26bee4785e3fd29a2d5c0b4d158b0d6c5eb80f78f26e5f92c7256ba84ed9"
+                  },
+                  {
+                      "path":  "LICENSES/GPL-3.0.txt",
+                      "bytes":  35149,
+                      "sha256":  "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/av-19.0.2/LICENSE.txt",
+                      "bytes":  1528,
+                      "sha256":  "f32ebcb6007dcc05eea369b3820e6391b0a7ef1ed763f30f1aca15dfdbacbe96"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/charset-normalizer-3.5.3/LICENSE",
+                      "bytes":  1092,
+                      "sha256":  "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/contourpy-1.4.0/LICENSE",
+                      "bytes":  1563,
+                      "sha256":  "0e55e86a8fbf3e9b482ae8dc9e111e1b0dc09a7d300e7f480dda68c1125ed614"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/cycler-0.12.1/LICENSE",
+                      "bytes":  1497,
+                      "sha256":  "f1218143d766da3fea66f13396b7f15df46a83303f29bf96ba6e98eb4d42f408"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/defusedxml-0.7.1/LICENSE",
+                      "bytes":  2409,
+                      "sha256":  "b80ce9da8c42a1f91079627fbbe2bf27210ae108a0ffe5f077d5b08e076c24c8"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/et-xmlfile-2.0.0/2-LICENCE.rst",
+                      "bytes":  1131,
+                      "sha256":  "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/et-xmlfile-2.0.0/LICENCE.python",
+                      "bytes":  14688,
+                      "sha256":  "4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/exifread-3.5.1/LICENSE",
+                      "bytes":  1536,
+                      "sha256":  "b4c0bed5909827f8497623c8a33a5a85e51c7d9a42e768c99b4a54876f635b30"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/fonttools-4.69.1/2-LICENSE.external",
+                      "bytes":  20410,
+                      "sha256":  "b082a5f86775b2641f01bccb8b9c82908481de5f502bb254b1e13bfc2a9f303d"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/fonttools-4.69.1/LICENSE",
+                      "bytes":  1093,
+                      "sha256":  "22bef80697ecfaa17f97e62b9a26dfa12820be05583e8dd12ad169b241274c99"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/jinja2-3.1.6/LICENSE.txt",
+                      "bytes":  1475,
+                      "sha256":  "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/kiwisolver-1.5.1/LICENSE",
+                      "bytes":  3360,
+                      "sha256":  "b24c2bf6185f31a124ad6bacccae3071bdc7ad7882de00b00110aa62abb76a15"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/lxml-6.2.1/LICENSE.txt",
+                      "bytes":  1538,
+                      "sha256":  "e7c3ce8d76331b0101cc46790ab43958ea90a364bcf962ed8763d5a818340e69"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/markupsafe-3.0.4/LICENSE.txt",
+                      "bytes":  1503,
+                      "sha256":  "4631ec0db5fd90a547e336817264c6798214338146f8ac94b4a57f96ee8c9ec4"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/matplotlib-3.11.2/LICENSE",
+                      "bytes":  63442,
+                      "sha256":  "822e8e528147569a41975592aee19c11992ab667ba50451cd929031d5fc74491"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/networkx-3.7/LICENSE.txt",
+                      "bytes":  1763,
+                      "sha256":  "6025f323ea29dc2f0ee0abd9523bf910186f55b0e148e6ebf646c55566278e2e"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/10-LICENSE.md",
+                      "bytes":  1523,
+                      "sha256":  "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/11-LICENSE.txt",
+                      "bytes":  2314,
+                      "sha256":  "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/12-LICENSE",
+                      "bytes":  1616,
+                      "sha256":  "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/13-LICENSE.md",
+                      "bytes":  3582,
+                      "sha256":  "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/14-LICENSE.md",
+                      "bytes":  2805,
+                      "sha256":  "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/15-LICENSE.md",
+                      "bytes":  2986,
+                      "sha256":  "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/16-LICENSE.md",
+                      "bytes":  1176,
+                      "sha256":  "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/17-LICENSE.md",
+                      "bytes":  1540,
+                      "sha256":  "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/18-LICENSE.md",
+                      "bytes":  1253,
+                      "sha256":  "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/19-LICENSE.md",
+                      "bytes":  340,
+                      "sha256":  "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/2-LICENSE",
+                      "bytes":  1616,
+                      "sha256":  "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/3-LICENSE.md",
+                      "bytes":  3582,
+                      "sha256":  "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/4-LICENSE.txt",
+                      "bytes":  45831,
+                      "sha256":  "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/5-LICENSE.txt",
+                      "bytes":  1039,
+                      "sha256":  "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/6-COPYING",
+                      "bytes":  704,
+                      "sha256":  "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/7-LICENSE",
+                      "bytes":  21155,
+                      "sha256":  "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/8-LICENSE.md",
+                      "bytes":  1542,
+                      "sha256":  "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/9-LICENSE",
+                      "bytes":  1573,
+                      "sha256":  "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/numpy-2.5.5/LICENSE.txt",
+                      "bytes":  1039,
+                      "sha256":  "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/openpyxl-3.1.5/LICENCE.rst",
+                      "bytes":  1131,
+                      "sha256":  "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/packaging-26.4/2-LICENSE.APACHE",
+                      "bytes":  10174,
+                      "sha256":  "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/packaging-26.4/3-LICENSE.BSD",
+                      "bytes":  1344,
+                      "sha256":  "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/packaging-26.4/LICENSE",
+                      "bytes":  197,
+                      "sha256":  "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/pillow-13.0.0/LICENSE",
+                      "bytes":  78481,
+                      "sha256":  "988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/pyinstaller-6.22.3/COPYING.txt",
+                      "bytes":  32604,
+                      "sha256":  "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/pyparsing-3.3.3/LICENSE",
+                      "bytes":  1062,
+                      "sha256":  "a5425f9dc14ac74d4c5f0b679e941f2442e32cca7452a4418d5b1a49893ebe4e"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/pypdf-7.3.1/LICENSE",
+                      "bytes":  1605,
+                      "sha256":  "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/python-dateutil-4.0.0/LICENSE",
+                      "bytes":  2889,
+                      "sha256":  "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/python-docx-1.2.0/LICENSE",
+                      "bytes":  1104,
+                      "sha256":  "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/python-pptx-1.0.2/LICENSE",
+                      "bytes":  1104,
+                      "sha256":  "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/reportlab-5.1.2/LICENSE",
+                      "bytes":  1707,
+                      "sha256":  "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/typing-extensions-4.16.0/LICENSE",
+                      "bytes":  13936,
+                      "sha256":  "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/tzdata-2026.6/LICENSE",
+                      "bytes":  625,
+                      "sha256":  "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46"
+                  },
+                  {
+                      "path":  "LICENSES/third-party/xlsxwriter-3.3.5/LICENSE.txt",
+                      "bytes":  1349,
+                      "sha256":  "79cd3a88b65ecd9996f4bbfb7f3adf0a75df366aa1d3bbb7fe150b9e43d5b4c7"
+                  },
+                  {
+                      "path":  "main.py",
+                      "bytes":  1373,
+                      "sha256":  "2d1a97dd3668a1ccae6d806da2e117d1dfa11ca8eaa9f1c7f1cf9ec8c43076d9"
+                  },
+                  {
+                      "path":  "PUBLIC_SOURCE_ALLOWLIST.json",
+                      "bytes":  87392,
+                      "sha256":  "5f40643ec1d578ea24fe1ef3cf916e557f3cf6ab2190a60c92f7a2389070551a"
+                  },
+                  {
+                      "path":  "PUBLICATION_CONSENT_RECORD.md",
+                      "bytes":  1448,
+                      "sha256":  "da877d9055a1eef3fa5f795d0a717fa8011f2bdbd306017e5e5649213320ac8e"
+                  },
+                  {
+                      "path":  "PUBLICATION_STATUS.md",
+                      "bytes":  1509,
+                      "sha256":  "48f169f50b2a42f7c4ea7f6cb7b5cb4202ab023472cb2aa9fab884dff84fce8b"
+                  },
+                  {
+                      "path":  "pyproject.toml",
+                      "bytes":  911,
+                      "sha256":  "359bbc71d5b997d72bf32a60f69ddd3678295db44894a38b21eac111fb262121"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  15746,
+                      "sha256":  "5995853ef727de20e2aaf4e0bce3e508d922d63d0fbc4b520ae76a28a2fc0b40"
+                  },
+                  {
+                      "path":  "requirements-source.txt",
+                      "bytes":  1015,
+                      "sha256":  "e49b53d721a185cdae5c723535c9aa16c2147fd9cd597de9ce5b189875235fca"
+                  },
+                  {
+                      "path":  "requirements-source-tests.txt",
+                      "bytes":  152,
+                      "sha256":  "eaf9916c621aaffee4d168398803267596ee2ce1a15eb9b704e16c1b3ab89526"
+                  },
+                  {
+                      "path":  "scripts/__init__.py",
+                      "bytes":  47,
+                      "sha256":  "1764b5dff7a084454e348aac486a8d9d2313b55c28c9d0a29cec847fd50db729"
+                  },
+                  {
+                      "path":  "scripts/generate_e_validation_scenarios.cmd",
+                      "bytes":  322,
+                      "sha256":  "5ab682f9bc4211a3317795132177e8cda5145c8e74f184230cca0a3880a88c1e"
+                  },
+                  {
+                      "path":  "scripts/generate_e_validation_scenarios.py",
+                      "bytes":  827,
+                      "sha256":  "c9ae2713f78bd428df16b1ea53328467f4005c572c9f7b54753646e8f5c0ca44"
+                  },
+                  {
+                      "path":  "scripts/generate_r4_av_scenarios.py",
+                      "bytes":  6483,
+                      "sha256":  "5f3b4a633e38360d7018e260abb3b43793661ae16e30b8dfc3ed9cf0806eabdb"
+                  },
+                  {
+                      "path":  "scripts/generate_synthetic_documents.cmd",
+                      "bytes":  495,
+                      "sha256":  "165a54ed20ff41f9914ddb1a6bcd5566c300666a8faa2821fb0953465868a50e"
+                  },
+                  {
+                      "path":  "scripts/generate_synthetic_documents.py",
+                      "bytes":  9568,
+                      "sha256":  "54bd01f83e1b185c74ab872b6a5259e7f30ae714c819191450692d86f67e167b"
+                  },
+                  {
+                      "path":  "scripts/generate_synthetic_geospatial.cmd",
+                      "bytes":  500,
+                      "sha256":  "e08fbc716590968ace7579a1d2703cd4c4b3b3da2620c90045159b57bd031338"
+                  },
+                  {
+                      "path":  "scripts/generate_synthetic_geospatial.py",
+                      "bytes":  2430,
+                      "sha256":  "4d7e2bc938fbc5ab6fe2e0f8ad4a1e2118247bb549968a9e59f509bf738f3301"
+                  },
+                  {
+                      "path":  "scripts/generate_synthetic_multimedia.cmd",
+                      "bytes":  478,
+                      "sha256":  "f2b281cbab00fd5ed74e9e2ca042e79f42657ffec5918c2ffcb83a30c3366a50"
+                  },
+                  {
+                      "path":  "scripts/generate_synthetic_multimedia.py",
+                      "bytes":  1436,
+                      "sha256":  "fa84b8069b5f7f1c923ea76c012b0e492791fc8573df8a8d80904338c8e49fdf"
+                  },
+                  {
+                      "path":  "scripts/install_source_windows.cmd",
+                      "bytes":  2130,
+                      "sha256":  "d2cb627c6d2fb70a31366ef9388d8c5d6b78571eee84f38b1619b38ee6b29702"
+                  },
+                  {
+                      "path":  "scripts/run_source_windows.cmd",
+                      "bytes":  656,
+                      "sha256":  "5a1d4cd6a7b7d2c1a9ccfc3c8deeee2ea309f416f44537edfd4b4c27312e51ab"
+                  },
+                  {
+                      "path":  "scripts/run_tests.cmd",
+                      "bytes":  204,
+                      "sha256":  "a7b35a22e2b0f5691245d1443ea3f808c1d96cc1d7747de62ce0e3ae2e20ef4f"
+                  },
+                  {
+                      "path":  "scripts/run_tests.py",
+                      "bytes":  8110,
+                      "sha256":  "24b7e7433b362433d15f0e610618fb1fe6fc9ef538cb63b21ac9b15c89727c13"
+                  },
+                  {
+                      "path":  "tests/conftest.py",
+                      "bytes":  703,
+                      "sha256":  "cfb89b3d4e5e4a9f59cb6ab598af137002b3efaed441277a08eefa0502cde569"
+                  },
+                  {
+                      "path":  "tests/test_architecture_r1.py",
+                      "bytes":  4186,
+                      "sha256":  "2d759b4505eab17ed44fb3db33679863aebba0e8f89b1447dde96bf21d036fb2"
+                  },
+                  {
+                      "path":  "tests/test_audit_exports.py",
+                      "bytes":  1650,
+                      "sha256":  "514e789d4bb70be3b7f951cb7e96e849792b7de7e68cdb8627466d5481e5a88a"
+                  },
+                  {
+                      "path":  "tests/test_audit_integration.py",
+                      "bytes":  8235,
+                      "sha256":  "5bcd9f3522e9f6daf6acbde32321eab15efe18f8ab8006f6ae4d3d9c4b32942c"
+                  },
+                  {
+                      "path":  "tests/test_audit_manager.py",
+                      "bytes":  7640,
+                      "sha256":  "a007abd5a335fb2d1178282116a936a8aecbe52cf17943801686665475f655e8"
+                  },
+                  {
+                      "path":  "tests/test_cartography.py",
+                      "bytes":  5474,
+                      "sha256":  "369229d69c17b49a18bd22220b222c91e8dbfb35d78305404dabc217ed9aa27a"
+                  },
+                  {
+                      "path":  "tests/test_case_manager.py",
+                      "bytes":  2001,
+                      "sha256":  "4d6ce7a8e52b08d931a99efb933f4fe5a03e8a5c7a89579f789c9c15ab1631a8"
+                  },
+                  {
+                      "path":  "tests/test_document_archive.py",
+                      "bytes":  6985,
+                      "sha256":  "9f92832d5303b4c3850b25043592b08421d02b3061addbf4dccc346622fdab76"
+                  },
+                  {
+                      "path":  "tests/test_document_engine.py",
+                      "bytes":  3441,
+                      "sha256":  "e28a04349e1e900e49b3e2322ec4c0d3af683399709f7561a429f50ad99f7bd4"
+                  },
+                  {
+                      "path":  "tests/test_document_formats.py",
+                      "bytes":  3423,
+                      "sha256":  "2002f709f1d4ff0b7de863c328b57597ff29bf996b1a7a5b4bdb44440a449817"
+                  },
+                  {
+                      "path":  "tests/test_document_service.py",
+                      "bytes":  12006,
+                      "sha256":  "b29c6f8cea912c3fdfad3d415a6fd813d16624f4514ae94036021ec46bd875a6"
+                  },
+                  {
+                      "path":  "tests/test_e_validation_scenarios.py",
+                      "bytes":  1144,
+                      "sha256":  "9219e6626344dc7ab02421f7d654102818a8d8f3de7989de142884314857e0c7"
+                  },
+                  {
+                      "path":  "tests/test_evidence_manager.py",
+                      "bytes":  4365,
+                      "sha256":  "45a0d869abbf42f3b9b5e1623c2d50b9a856b895c6bcd899fea1a7b44f6e1099"
+                  },
+                  {
+                      "path":  "tests/test_geospatial_engine.py",
+                      "bytes":  12437,
+                      "sha256":  "c5019195d92b93736c6a789eeb2b79bbfd952172b34853cad7cfaa52d7fd6b92"
+                  },
+                  {
+                      "path":  "tests/test_integrity.py",
+                      "bytes":  2268,
+                      "sha256":  "1a015ad23f96c7fe31c40690c44180edfd0c97ef847dec45fee454dff449c2e3"
+                  },
+                  {
+                      "path":  "tests/test_intelligence_engine.py",
+                      "bytes":  76743,
+                      "sha256":  "4a49b2d950532ff78bd09f44aeaf83784beb7d12a259a06925a9a2a9f318b698"
+                  },
+                  {
+                      "path":  "tests/test_language_manager.py",
+                      "bytes":  2870,
+                      "sha256":  "4ce144c1cb4ee75cd64b8c8939a36c9726ead736c32d508cc8069c7a1dc27981"
+                  },
+                  {
+                      "path":  "tests/test_linguistic_quality.py",
+                      "bytes":  6464,
+                      "sha256":  "655de8dd478c92b40d0c2695e36c38cbe819800b2133e4032390390d2b2a43a9"
+                  },
+                  {
+                      "path":  "tests/test_media_pipeline.py",
+                      "bytes":  13186,
+                      "sha256":  "6079d31907e0bfb1c2108f55ba590bb49d503db2d601edcca54daa1dd8379136"
+                  },
+                  {
+                      "path":  "tests/test_migrations.py",
+                      "bytes":  5241,
+                      "sha256":  "a2ff9a26e321dd44b7aaed669b5735e098efa818d54368260a4c812dd6800b31"
+                  },
+                  {
+                      "path":  "tests/test_multimedia_service.py",
+                      "bytes":  8542,
+                      "sha256":  "e39cb23b7e786f67810e7fc9e7cca2b204ebbd72ad20151c436a1a3569893807"
+                  },
+                  {
+                      "path":  "tests/test_run_tests.py",
+                      "bytes":  10764,
+                      "sha256":  "7e9c7587bf5b67e31ba898efad80100b4662807a2ff1b5b1675ff453f7ecef35"
+                  },
+                  {
+                      "path":  "tests/test_synthetic_multimedia_scenario.py",
+                      "bytes":  12903,
+                      "sha256":  "1900e980ee2be2e6dca41b01ed7ad1ef78cedbbf35b8e1729453c0196f11cab8"
+                  },
+                  {
+                      "path":  "tests/test_ui_documents.py",
+                      "bytes":  4137,
+                      "sha256":  "b73541ac4d940bd90b9a5592e60ebf2e95c0e9a69ef41b4a609362064fc74e09"
+                  },
+                  {
+                      "path":  "tests/test_ui_forensics.py",
+                      "bytes":  123955,
+                      "sha256":  "fbb1abfdf25c7eec679e85b78cb24c088f31010b6c8db35c7b124b64ea5dd1d9"
+                  },
+                  {
+                      "path":  "tests/test_ui_geospatial.py",
+                      "bytes":  20398,
+                      "sha256":  "2febceba9a622642bfdc9ebc2db8bb03f31a744212f13d41b5ac54c01c8cf2bc"
+                  },
+                  {
+                      "path":  "tests/test_ui_visual_layout.py",
+                      "bytes":  41559,
+                      "sha256":  "448d21c0e56d924204aea2f0879967c8247ee924302449f17ef17987e9be634e"
+                  },
+                  {
+                      "path":  "tests/test_whatsapp_analysis.py",
+                      "bytes":  30772,
+                      "sha256":  "56605a013e184277732320d315f837cb3eb37cbff3cee01cd7e6b0a3b1cbeac6"
+                  },
+                  {
+                      "path":  "tests/test_work_copy_manager.py",
+                      "bytes":  9062,
+                      "sha256":  "6c2db8870d4ca04c056280dbf41ea98bd91d0a6ca7cd867efedb3ffbd0f3955b"
+                  },
+                  {
+                      "path":  "THIRD_PARTY_NOTICES.md",
+                      "bytes":  2923,
+                      "sha256":  "5fedf4f8cb37a7e0f10a300553f8c909b5b2334a33abdd1933164709a3f2d9a5"
+                  }
+              ],
+    "notes":  [
+                  "Reconstruction of previous verified source and reduced synthetic data, not byte-identical original GitHub final.",
+                  "Reported consent, see PUBLICATION_CONSENT_RECORD.md. No signed declarations included.",
+                  "No binary redistribution; tests not run."
+              ]
+}

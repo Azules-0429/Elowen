@@ -1,0 +1,383 @@
+
+/* Elowen - Adaptive Botanical Theme */
+
+QMainWindow,
+QWidget#mainContent,
+QWidget#contentPage,
+QStackedWidget {
+    background-color: @BG@;
+}
+
+QWidget {
+    font-family: "Segoe UI";
+    font-size: 13px;
+    color: @TEXT@;
+}
+
+QFrame#reportGroup {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 10px;
+    padding: 4px;
+}
+
+QWidget#sidebar {
+    background: qlineargradient(
+        x1: 0, y1: 0,
+        x2: 1, y2: 1,
+        stop: 0 @SIDEBAR_START@,
+        stop: 1 @SIDEBAR_END@
+    );
+}
+
+QWidget#sidebar QLabel {
+    background: transparent;
+}
+
+QWidget#navContainer {
+    background: transparent;
+}
+
+QLabel#brand {
+    font-family: "Georgia";
+    font-size: 30px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+QLabel#brandSubtitle {
+    color: #D9EED0;
+    font-size: 9px;
+}
+
+QLabel#sidebarSection {
+    color: #D1E7C9;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+QLabel#sidebarFooter {
+    color: #D9EED0;
+    font-size: 11px;
+}
+
+QLabel#pageTitle {
+    font-family: "Georgia";
+    font-size: 28px;
+    font-weight: bold;
+    color: @TEXT@;
+}
+
+QLabel#subtitle {
+    color: @MUTED@;
+    font-size: 13px;
+}
+
+QLabel#breadcrumb {
+    color: @MUTED@;
+    font-size: 11px;
+}
+
+QLabel#statValue {
+    font-family: "Georgia";
+    font-size: 34px;
+    font-weight: bold;
+    color: @TEXT@;
+}
+
+QLabel#statTitle {
+    color: @TEXT@;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+QLabel#sectionTitle {
+    color: @TEXT@;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 1px 2px 3px;
+}
+
+QLabel#emptyTitle {
+    color: @TEXT@;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QFrame#card {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 10px;
+}
+
+QFrame#footer {
+    background-color: @SOFT@;
+    border-radius: 8px;
+}
+
+QPushButton {
+    background-color: @PRIMARY@;
+    color: @BUTTON_TEXT@;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: @PRIMARY_HOVER@;
+}
+
+QPushButton:pressed {
+    background-color: @SELECTED@;
+    color: @SELECTED_TEXT@;
+}
+
+QPushButton#navigation {
+    background-color: transparent;
+    color: @NAV_TEXT@;
+    text-align: left;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-weight: normal;
+}
+
+QPushButton#navigation:hover {
+    background-color: @NAV_HOVER@;
+}
+
+QPushButton#navigation:checked {
+    background-color: @SELECTED@;
+    color: @SELECTED_TEXT@;
+    font-weight: 600;
+}
+
+QPushButton#navigation:disabled {
+    color: @NAV_DISABLED@;
+    background-color: transparent;
+}
+
+QComboBox#themeSelector {
+    background-color: rgba(255, 255, 255, 22);
+    color: #E5F1DF;
+    border: 1px solid #75A380;
+    border-radius: 7px;
+    padding: 4px 28px 4px 8px;
+}
+
+QComboBox#themeSelector:hover {
+    background-color: rgba(255, 255, 255, 40);
+}
+
+QComboBox#themeSelector::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox#themeSelector QAbstractItemView {
+    background-color: @CARD@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    selection-background-color: @SELECTED@;
+    selection-color: @SELECTED_TEXT@;
+    padding: 4px;
+}
+
+QLineEdit,
+QTextEdit,
+QDateEdit,
+QComboBox,
+QSpinBox,
+QDoubleSpinBox {
+    background-color: @INPUT@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    border-radius: 7px;
+    padding: 4px 8px;
+    selection-background-color: @SELECTED@;
+    selection-color: @SELECTED_TEXT@;
+}
+
+QLineEdit:focus,
+QTextEdit:focus,
+QDateEdit:focus,
+QComboBox:focus {
+    border: 1px solid @ACCENT@;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: right center;
+    width: 24px;
+    border: none;
+}
+
+QComboBox QAbstractItemView {
+    background-color: @CARD@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    outline: 0;
+    selection-background-color: @SELECTED@;
+    selection-color: @SELECTED_TEXT@;
+}
+
+QComboBox QAbstractItemView::item {
+    min-height: 26px;
+    padding: 5px 8px;
+}
+
+QTabWidget#analysisTabs::pane {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 7px;
+    top: -1px;
+}
+
+QTabWidget#analysisTabs QTabBar::tab {
+    background-color: @SOFT@;
+    color: @MUTED@;
+    border: 1px solid @BORDER@;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 7px 12px;
+    margin-right: 2px;
+}
+
+QTabWidget#analysisTabs QTabBar::tab:selected {
+    background-color: @SELECTED@;
+    color: @SELECTED_TEXT@;
+    font-weight: 600;
+}
+
+QTabWidget#analysisTabs QTabBar::tab:hover:!selected {
+    background-color: @ALTERNATE@;
+    color: @TEXT@;
+}
+
+QFrame#analysisOptions {
+    background-color: @CARD@;
+    border: 1px solid @BORDER@;
+    border-radius: 7px;
+}
+
+QToolButton {
+    background-color: @SOFT@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    border-radius: 6px;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+QToolButton:checked {
+    background-color: @SELECTED@;
+    color: @SELECTED_TEXT@;
+}
+
+QPushButton#primaryAction {
+    background-color: @PRIMARY@;
+    color: @BUTTON_TEXT@;
+    font-size: 14px;
+}
+
+QPushButton#primaryAction:disabled {
+    background-color: @SOFT@;
+    color: @MUTED@;
+}
+
+QLabel#analysisState {
+    background-color: @SOFT@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    border-left: 4px solid @PRIMARY@;
+    border-radius: 6px;
+    padding: 7px 10px;
+}
+
+QTableWidget {
+    background-color: @CARD@;
+    color: @TEXT@;
+    alternate-background-color: @ALTERNATE@;
+    border: 1px solid @BORDER@;
+    border-radius: 8px;
+    gridline-color: @BORDER@;
+    selection-background-color: @SELECTED@;
+    selection-color: @SELECTED_TEXT@;
+}
+
+QTableWidget::item {
+    padding: 4px 6px;
+}
+
+QTableWidget::item:selected {
+    border: 1px solid @ACCENT@;
+}
+
+QTableWidget::item:hover:!selected {
+    background-color: @SOFT@;
+}
+
+QHeaderView::section:horizontal {
+    border-right: 1px solid @BORDER@;
+    border-bottom: 2px solid @ACCENT@;
+}
+
+QHeaderView::section {
+    background-color: @SIDEBAR_END@;
+    color: @NAV_TEXT@;
+    padding: 7px 9px;
+    border: none;
+    font-weight: 600;
+}
+
+QDialog,
+QMessageBox,
+QCalendarWidget {
+    background-color: @BG@;
+    color: @TEXT@;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: @ACCENT@;
+    min-height: 25px;
+    border-radius: 2px;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QToolTip {
+    background-color: @CARD@;
+    color: @TEXT@;
+    border: 1px solid @BORDER@;
+    padding: 6px;
+}
+
+QLabel#auditStatus[integrityState="valid"] {
+    color: @PRIMARY@;
+    font-weight: 600;
+}
+
+QLabel#auditStatus[integrityState="invalid"] {
+    color: #C43D3D;
+    font-weight: 700;
+}

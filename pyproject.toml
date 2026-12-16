@@ -1,0 +1,38 @@
+
+[project]
+name = "elowen"
+version = "1.0.0rc1"
+description = "Independent academic WhatsApp digital forensic analysis toolkit"
+requires-python = ">=3.12,<3.13"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = [
+    "av==19.0.2",
+    "ExifRead==3.5.1",
+    "defusedxml==0.7.1",
+    "pypdf==7.3.1",
+    "python-docx==1.2.0",
+    "openpyxl==3.1.5",
+    "python-pptx==1.0.2",
+    "lxml==6.2.1",
+    "matplotlib==3.11.2",
+    "networkx==3.7",
+    "numpy==2.5.5",
+    "Pillow==13.0.0",
+    "PySide6==6.12.0",
+    "PySide6_Addons==6.12.0",
+    "PySide6_Essentials==6.12.0",
+    "PySide6_Pdf==6.12.0.140",
+    "reportlab==5.1.2",
+]
+
+[project.optional-dependencies]
+windows-build = [
+    "PyInstaller==6.22.3",
+    "pyinstaller-hooks-contrib==2026.11",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v -p no:cacheprovider"

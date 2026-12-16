@@ -1,0 +1,30 @@
+{
+  "schema": "elowen-validation-synthetic-subset-v1",
+  "synthetic_only": true,
+  "h264_included": false,
+  "permission_to_share_confirmed": true,
+  "source_dataset_sha256": "efa7d3737317ce9d0020eade68a0a65d03c119c9b0ad0de9c6f6f1a7364b0a9a",
+  "components": [
+    {
+      "path": "01_conversations.zip",
+      "bytes": 1566,
+      "sha256": "d6c8e961b80d5be4784fcf7ce11676bf179af39aac6a188ac78e10f77cb79283"
+    },
+    {
+      "path": "03_documents.zip",
+      "bytes": 62481,
+      "sha256": "0464145e432562dfa26e866941c0d2310c9f815414f97b1432af7383ea7e9d5b"
+    },
+    {
+      "path": "04_geospatial.zip",
+      "bytes": 2977,
+      "sha256": "122135a7f3792e6917d5d8e0379ca418f367d940a2e6c1e2370b80f27dca0b74"
+    }
+  ],
+  "limitations": [
+    "No se incluye 02_multimedia.zip ni video H.264/MP4.",
+    "Esta selección no cubre video ni acredita reproducción multimedia física.",
+    "Solo datos sintéticos propios autorizados para demostración académica; consultar PUBLICATION_CONSENT_RECORD.md."
+  ],
+  "permission_basis": "Consentimiento de ambas integrantes comunicado en la conversación de preparación de Elowen-GitHub-Final; no es una certificación legal independiente."
+}
